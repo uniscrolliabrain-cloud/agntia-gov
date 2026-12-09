@@ -1,0 +1,4 @@
+# MT03 — Reutilización pública europea
+2026-12-09. Fuentes oficiales y operadores consultados. Investigación documental, no auditoría de código, licencias por versión ni certificación. G0 permanece OPEN. El progreso se mide por gates, no tiempo.
+Hallazgo: CTT y catálogo europeo son fuentes de descubrimiento; los proyectos Decidim, CONSUL, eVaka, OS2 y OpenFisca permiten estudiar reutilización y gobernanza real. Ninguna solución se aprueba automáticamente. Se introduce Reuse Gate antes del plan de generación. Leer MT01/MT02 como antecedentes; no duplicar kernel.
+Entregables: inventario español, casos europeos, contrato de evaluación, catálogo de patrones, gates y fuentes. Siguiente MT04 infraestructura soberana. No se modifica upstream.
