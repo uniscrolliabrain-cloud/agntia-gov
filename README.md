@@ -1,0 +1,25 @@
+# Agntia GOV
+## La Administración del futuro tiene la capacidad de crear su propia tecnología.
+
+Fábrica soberana de software público asistida por IA, especializada en España y Europa. Permite a equipos municipales diseñar, generar, probar, adaptar y mantener aplicaciones bajo gobierno humano, seguridad por diseño, interoperabilidad, accesibilidad y criptoagilidad poscuántica.
+
+**Estado:** iniciativa fundacional; no es un producto certificado ni operativo todavía. El PMV se construirá reutilizando AgntiaPro y Agntia Code, previa auditoría de sus contratos reales.
+
+## Índice fundacional
+- [Visión y producto](docs/foundation/01-vision.md)
+- [Arquitectura e integración](docs/foundation/02-architecture.md)
+- [Normativa y cumplimiento](docs/foundation/03-regulation.md)
+- [Ciberseguridad](docs/foundation/04-security.md)
+- [Criptografía poscuántica](docs/foundation/05-crypto.md)
+- [Pattern Factory](docs/foundation/06-factory.md)
+- [Catálogo municipal](docs/foundation/07-catalog.md)
+- [Interoperabilidad y soberanía](docs/foundation/08-interoperability.md)
+- [Experiencia y operación](docs/foundation/09-ux.md)
+- [Verificación y evidencias](docs/foundation/10-verification.md)
+- [Plan de construcción](docs/foundation/11-roadmap.md)
+- [Modelo empresarial](docs/foundation/12-business.md)
+
+## Principio rector
+Slow propone → Kernel valida → Runtime ejecuta → Fast comunica. Ningún agente puede autorizar su propia excepción, modificar políticas obligatorias ni declarar conformidad legal sin evidencias y revisión competente.
+
+Los documentos son requisitos propuestos, no afirmaciones de implementación. La autoridad pública conserva responsabilidad, titularidad y decisión de despliegue. No introducir datos reales durante el PMV.
