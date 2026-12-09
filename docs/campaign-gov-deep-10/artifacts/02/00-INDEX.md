@@ -1,0 +1,3 @@
+# MT02 — Ontología municipal
+[Fuentes](01-sources.md) · [Competencias](02-competences.md) · [Ontología](03-ontology.md) · [Autoridad](04-authority.md) · [Catálogo](05-catalog.md) · [Demostradores](06-journeys.md) · [Reutilización](07-reuse.md) · [Gates](08-gates.md).
+Todos los contratos y decisiones de diseño son PROPOSAL, no implementados. Baseline GOV 8106bb70; crosswalk upstream MT01. Fecha consulta 2026-12-09.
