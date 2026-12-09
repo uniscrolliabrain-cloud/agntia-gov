@@ -26,3 +26,6 @@ Entrada 1cadbd8964d6cb36e6f885fa0bd25071058bdd92. 9 artefactos e informe08; 16 r
 
 ## MT09 — 2026-12-09
 Entrada 0c42ba67aa9def0c3f0620eafbcf6632c7693cea. 10 artefactos, informe09; 76 activos DRAFT, 3 slices, 8 operaciones mock, 15 pruebas NOT_RUN, 10 hallazgos. No BUILD ni adhesión aprobados; G0/G1/G3/G4/G5/G6/G7 OPEN. Próximo MT10.
+
+## MT10 — 2026-12-09
+Entrada 417b9102fabd71c68b92b42a5b6973fac0958271. 11 artefactos, informe10, 18 paquetes trabajo, 20 grupos críticos, 17 hallazgos baseline reconciliados, G0–G8 OPEN. Campaña documental 10/10 READY_FOR_REVIEW parcial. No implementar sin autorización; PS01/02 siguiente propuesta. No cambios upstream ni pruebas.

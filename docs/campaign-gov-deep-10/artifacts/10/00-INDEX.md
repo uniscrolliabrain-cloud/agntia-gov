@@ -1,0 +1,3 @@
+# MT10 — Blueprint maestro
+Baseline 417b9102fabd71c68b92b42a5b6973fac0958271. [Arquitectura](01-blueprint.md) · [Convergencia](02-convergence.md) · [Backlog](03-backlog.md) · [Gates](04-gates.md) · [Trazabilidad](05-traceability.md) · [PMV](06-pmv.md) · [Expediente](07-example-evidence.json) · [Operación y economía](08-operations-business.md) · [Revisión y handoff](09-review.md) · [Grafo machine-readable](10-backlog.json).
+La campaña documental termina READY_FOR_REVIEW parcial, no inicia implementación. D01–D08 vigentes. Todos gates productivos OPEN.

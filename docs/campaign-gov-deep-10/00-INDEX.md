@@ -14,3 +14,6 @@ Leer auditoría, protocolo, decisiones y bitácora antes de cada prompt. Ejecuta
 - 10 Convergencia final, PMV verificable y expediente de construcción: [prompt](prompts/10.md) · [informe](reports/10.md)
 ## Gobierno
 [Auditoría baseline](01-AUDIT-BASELINE.md) · [Protocolo](02-PROTOCOL.md) · [Decisiones](03-DECISIONS.md) · [Bitácora](04-LOG.md)
+
+## Cierre documental
+10/10 informes publicados. [Blueprint y backlog maestro](artifacts/10/00-INDEX.md). G0–G8 OPEN; no implementación automática.

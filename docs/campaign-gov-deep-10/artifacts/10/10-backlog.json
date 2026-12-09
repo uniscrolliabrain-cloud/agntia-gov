@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "baseline": "417b9102fabd71c68b92b42a5b6973fac0958271",
+  "status": "PROPOSED",
+  "patchsets": [
+    {
+      "id": "PS01",
+      "title": "Baseline reproducible y licencias",
+      "gates": [
+        "G0",
+        "G1"
+      ],
+      "dependsOn": [],
+      "paths": "agente/package.json; pnpm-lock.yaml; scripts/gate-report.ts; coder/package.json",
+      "work": "Fijar SHA, verificar derechos y lockfiles, revisar scripts, checkout desechable y ejecutar typecheck/gate focales autorizados; no confiar en CI histórica",
+      "acceptance": "logs, SBOM, SHA y matriz de incompatibilidades",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS02",
+      "title": "Distribución GOV y contratos efectivos",
+      "gates": [
+        "G1"
+      ],
+      "dependsOn": [
+        "PS01"
+      ],
+      "paths": "propuesta packages/gov-domain, deployment/gov; upstream packages/domain/src/kernel.ts",
+      "work": "Resolver empaquetado y ports, importación de contratos reales, ADR composición, mapa de dispatch; no duplicar kernel",
+      "acceptance": "build reproducible y tests de contratos",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS03",
+      "title": "Autoridad institucional y tenancy",
+      "gates": [
+        "G3"
+      ],
+      "dependsOn": [
+        "PS02"
+      ],
+      "paths": "KernelContext, tenantOf, PolicyDecisionPoint; proposed gov-domain/authority",
+      "work": "identidad server-side, relación institución/tenant/órgano, vigencia de instrumento y propósito; evitar default tenant",
+      "acceptance": "P02/P03/P06, F01–04 MT02",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS04",
+      "title": "Runtime gobernado y evidencia atómica",
+      "gates": [
+        "G3"
+      ],
+      "dependsOn": [
+        "PS02"
+      ],
+      "paths": "apps/server/src/kernel/kernel.ts; engine/sop-executor.ts; CapabilityRunner",
+      "work": "hacer obligatorios transaction/lock y governed_v2 en perfil GOV, mapear rutas directas y aprobación efectiva, receipts y reconciliación",
+      "acceptance": "P05/P10/P15, crash/replay y ausencia de bypass",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS05",
+      "title": "Registro jurídico y reuse gate",
+      "gates": [
+        "G0",
+        "G1",
+        "G3"
+      ],
+      "dependsOn": [
+        "PS02",
+        "PS03"
+      ],
+      "paths": "propuesta packages/gov-regulatory; PatternCompiler/PDP",
+      "work": "46 candidatos revisados por aplicabilidad, fuentes versionadas, UNKNOWN bloquea; búsqueda CTT/alternativas y licencia antes de BUILD",
+      "acceptance": "MT03 fixtures, reuse decision por A/B/C",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS06",
+      "title": "BOM y laboratorio soberano",
+      "gates": [
+        "G2"
+      ],
+      "dependsOn": [
+        "PS01",
+        "PS02"
+      ],
+      "paths": "propuesta deployment/gov/{base,overlays,mirror}; MT05 BOM",
+      "work": "versiones soportadas, exactos digests, identidad, DB/restore, sandbox separado, imports offline",
+      "acceptance": "instalación reproducible y pruebas MT05",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS07",
+      "title": "Admisión multimodelo y RAG",
+      "gates": [
+        "G2",
+        "G3"
+      ],
+      "dependsOn": [
+        "PS03",
+        "PS04",
+        "PS06"
+      ],
+      "paths": "apps/server/src/engine/model-chain.ts; embeddings.ts; code/providers.ts; cognition/v2/provider.ts",
+      "work": "adaptar ports, impedir global fallback, egress por intento y feature, ACL y fuentes vigentes, benchmark holdout",
+      "acceptance": "P12/P16 y MT06 benchmark; airgap sin egress",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS08",
+      "title": "Cadena de suministro y sandbox coder",
+      "gates": [
+        "G2",
+        "G4"
+      ],
+      "dependsOn": [
+        "PS04",
+        "PS06"
+      ],
+      "paths": "CodeBridgePort, code_run/code_await; propuesta deployment/gov/build",
+      "work": "build aislado, artefactos firmados, mirror y digest, cancelación/receipts, admission independiente",
+      "acceptance": "P09/P17; build sintético offline",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS09",
+      "title": "Seguridad y cualificación",
+      "gates": [
+        "G5"
+      ],
+      "dependsOn": [
+        "PS03",
+        "PS04",
+        "PS06",
+        "PS07",
+        "PS08"
+      ],
+      "paths": "propuesta evidence/security; CyberSdkBridge",
+      "work": "SoA completa, análisis formal donde exigible, certificados/PES, vulnerabilidades, delegación acotada y runbooks",
+      "acceptance": "MT07 P01–22 y revisión independiente",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS10",
+      "title": "Criptoagilidad y CBOM",
+      "gates": [
+        "G5"
+      ],
+      "dependsOn": [
+        "PS06",
+        "PS09"
+      ],
+      "paths": "propuesta packages/gov-crypto; deployment/gov/trust",
+      "work": "inventario real, perfiles autorizados, RFC10024 laboratorio, custodia, evitar downgrade y separar firma legal",
+      "acceptance": "MT08 QP01–24 y gate autorización",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS11",
+      "title": "Pattern Factory y contratos de activos",
+      "gates": [
+        "G4"
+      ],
+      "dependsOn": [
+        "PS04",
+        "PS05",
+        "PS07",
+        "PS08"
+      ],
+      "paths": "PatternCompiler/PatternCatalog/publication; propuesta factory/gov",
+      "work": "validar 76 drafts por necesidad, schema y dependencias, exactos controles y tests; no inflar 780",
+      "acceptance": "validación grafo, publicación y revocación",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS12",
+      "title": "Slice A reservas",
+      "gates": [
+        "G4"
+      ],
+      "dependsOn": [
+        "PS11"
+      ],
+      "paths": "propuesta factory/gov/templates/reservation",
+      "work": "reuse aprobado, capacity lock, idempotencia, holds, DST, cancelación, UI accesible",
+      "acceptance": "E2E A y race",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS13",
+      "title": "Slice B avisos",
+      "gates": [
+        "G4"
+      ],
+      "dependsOn": [
+        "PS11"
+      ],
+      "paths": "propuesta factory/gov/templates/urban-report",
+      "work": "reuse FixMyStreet evaluado, asignación, estados, proyección pública y redirección formal",
+      "acceptance": "E2E B y privacidad",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS14",
+      "title": "Slice C parques",
+      "gates": [
+        "G4"
+      ],
+      "dependsOn": [
+        "PS11"
+      ],
+      "paths": "propuesta factory/gov/templates/park-inventory",
+      "work": "reuse GIS evaluado, versión, geometría, órdenes y export controlado",
+      "acceptance": "E2E C y roundtrip",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS15",
+      "title": "UX y adaptadores mock",
+      "gates": [
+        "G4"
+      ],
+      "dependsOn": [
+        "PS03",
+        "PS11",
+        "PS12",
+        "PS13",
+        "PS14"
+      ],
+      "paths": "propuesta apps/gov-web; packages/gov-connectors",
+      "work": "Plan/Code/Preview, estados reales, revisión y export, contratos mock completos, teclado y lector",
+      "acceptance": "OpenAPI validado, E2E y auditoría accesibilidad",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS16",
+      "title": "Expediente y PMV reproducible",
+      "gates": [
+        "G6"
+      ],
+      "dependsOn": [
+        "PS09",
+        "PS10",
+        "PS12",
+        "PS13",
+        "PS14",
+        "PS15"
+      ],
+      "paths": "propuesta verification/gov; evidence/manifest",
+      "work": "build tres apps desde intención, restore, export, verificación independiente, sin datos reales",
+      "acceptance": "expedientes y aceptación formal interna",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS17",
+      "title": "Piloto institucional autorizado",
+      "gates": [
+        "G7"
+      ],
+      "dependsOn": [
+        "PS16"
+      ],
+      "paths": "propuesta docs/pilot; manifests por institución",
+      "work": "contratación, clasificación, adhesión, DPA, evaluación/certificación aplicable, responsables y riesgo residual",
+      "acceptance": "autorizaciones y evidencias del sistema concreto",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "PS18",
+      "title": "Operación productiva y salida",
+      "gates": [
+        "G8"
+      ],
+      "dependsOn": [
+        "PS17"
+      ],
+      "paths": "propuesta operations/gov",
+      "work": "soporte, SLAs, incidentes, actualizaciones, portabilidad, revocación, restauración y revisión vigente",
+      "acceptance": "aceptación operativa y pruebas continuas",
+      "status": "NOT_STARTED"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "example": true,
+  "synthetic": true,
+  "status": "NOT_RUN",
+  "systemRef": "fixture:reservation-demo",
+  "scope": "LAB_ONLY",
+  "baseline": "417b9102fabd71c68b92b42a5b6973fac0958271",
+  "releaseDigest": null,
+  "tenantRef": "fixture:municipality-a",
+  "intentRef": "fixture:reserve-court",
+  "authorityRef": null,
+  "reuseDecision": {
+    "state": "DEFER",
+    "approvalRef": null
+  },
+  "classification": {
+    "state": "DRAFT",
+    "ensCategory": null
+  },
+  "planDigest": null,
+  "approvalRef": null,
+  "policyDigest": null,
+  "modelAdmissionRef": null,
+  "bomRef": null,
+  "sbomRef": null,
+  "cbomRef": null,
+  "cryptoProfileRef": null,
+  "tests": [
+    {
+      "id": "gov.test.reservation-race",
+      "result": "NOT_RUN",
+      "evidenceRef": null
+    },
+    {
+      "id": "gov.test.tenant-isolation",
+      "result": "NOT_RUN",
+      "evidenceRef": null
+    },
+    {
+      "id": "gov.test.keyboard-flow",
+      "result": "NOT_RUN",
+      "evidenceRef": null
+    },
+    {
+      "id": "gov.test.artifact-integrity",
+      "result": "NOT_RUN",
+      "evidenceRef": null
+    },
+    {
+      "id": "gov.test.restore",
+      "result": "NOT_RUN",
+      "evidenceRef": null
+    }
+  ],
+  "riskAcceptanceRef": null,
+  "reviewerRef": null,
+  "gate": {
+    "id": "G6",
+    "status": "OPEN"
+  },
+  "externalEffects": false,
+  "productionAuthorized": false
+}
