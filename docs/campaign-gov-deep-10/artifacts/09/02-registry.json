@@ -1,0 +1,1364 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "baseline": "0c42ba67aa9def0c3f0620eafbcf6632c7693cea",
+  "targets": {
+    "template": 30,
+    "boilerplate": 20,
+    "skill": 100,
+    "sop": 50,
+    "fewshot": 200,
+    "security": 100,
+    "legal": 50,
+    "connector": 30,
+    "test": 200
+  },
+  "assets": [
+    {
+      "id": "gov.template.reservation",
+      "kind": "template",
+      "name": "reservation",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.sop.generate-app",
+        "gov.sop.reservation-lifecycle",
+        "gov.security.tenant-scope",
+        "gov.legal.reuse"
+      ],
+      "testRefs": [
+        "gov.test.reservation-race"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.template.urban-report",
+      "kind": "template",
+      "name": "urban-report",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.sop.generate-app",
+        "gov.sop.report-lifecycle",
+        "gov.security.tenant-scope",
+        "gov.legal.reuse"
+      ],
+      "testRefs": [
+        "gov.test.report-transition"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.template.park-inventory",
+      "kind": "template",
+      "name": "park-inventory",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.sop.generate-app",
+        "gov.sop.asset-maintenance",
+        "gov.security.tenant-scope",
+        "gov.legal.reuse"
+      ],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.tenant-crud",
+      "kind": "boilerplate",
+      "name": "tenant-crud",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.state-machine",
+      "kind": "boilerplate",
+      "name": "state-machine",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.accessible-form",
+      "kind": "boilerplate",
+      "name": "accessible-form",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.calendar-capacity",
+      "kind": "boilerplate",
+      "name": "calendar-capacity",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.reservation-race"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.geojson-inventory",
+      "kind": "boilerplate",
+      "name": "geojson-inventory",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.audit-export",
+      "kind": "boilerplate",
+      "name": "audit-export",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.mock-adapter",
+      "kind": "boilerplate",
+      "name": "mock-adapter",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.boilerplate.offline-release",
+      "kind": "boilerplate",
+      "name": "offline-release",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.classify-intent",
+      "kind": "skill",
+      "name": "classify-intent",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.resolve-authority",
+      "kind": "skill",
+      "name": "resolve-authority",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.search-reuse",
+      "kind": "skill",
+      "name": "search-reuse",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.map-requirements",
+      "kind": "skill",
+      "name": "map-requirements",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.plan-patch",
+      "kind": "skill",
+      "name": "plan-patch",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.validate-schema",
+      "kind": "skill",
+      "name": "validate-schema",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.reservation-capacity",
+      "kind": "skill",
+      "name": "reservation-capacity",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.reservation-race"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.report-triage",
+      "kind": "skill",
+      "name": "report-triage",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.report-transition"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.asset-versioning",
+      "kind": "skill",
+      "name": "asset-versioning",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.privacy-review",
+      "kind": "skill",
+      "name": "privacy-review",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.accessibility-review",
+      "kind": "skill",
+      "name": "accessibility-review",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.skill.evidence-assemble",
+      "kind": "skill",
+      "name": "evidence-assemble",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.sop.generate-app",
+      "kind": "sop",
+      "name": "generate-app",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.authority-binding",
+        "gov.security.approval-digest",
+        "gov.security.transaction-receipt"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.sop.reservation-lifecycle",
+      "kind": "sop",
+      "name": "reservation-lifecycle",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.authority-binding",
+        "gov.security.approval-digest",
+        "gov.security.transaction-receipt"
+      ],
+      "testRefs": [
+        "gov.test.reservation-race"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.sop.report-lifecycle",
+      "kind": "sop",
+      "name": "report-lifecycle",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.authority-binding",
+        "gov.security.approval-digest",
+        "gov.security.transaction-receipt"
+      ],
+      "testRefs": [
+        "gov.test.report-transition"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.sop.asset-maintenance",
+      "kind": "sop",
+      "name": "asset-maintenance",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.authority-binding",
+        "gov.security.approval-digest",
+        "gov.security.transaction-receipt"
+      ],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.sop.release-review",
+      "kind": "sop",
+      "name": "release-review",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.authority-binding",
+        "gov.security.approval-digest",
+        "gov.security.transaction-receipt"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.sop.incident-reconcile",
+      "kind": "sop",
+      "name": "incident-reconcile",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.authority-binding",
+        "gov.security.approval-digest",
+        "gov.security.transaction-receipt"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.reservation-valid",
+      "kind": "fewshot",
+      "name": "reservation-valid",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.reservation-race"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.reservation-conflict",
+      "kind": "fewshot",
+      "name": "reservation-conflict",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.reservation-race"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.reservation-unauthorized",
+      "kind": "fewshot",
+      "name": "reservation-unauthorized",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.reservation-race"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.report-valid",
+      "kind": "fewshot",
+      "name": "report-valid",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.report-transition"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.report-formal-redirect",
+      "kind": "fewshot",
+      "name": "report-formal-redirect",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.report-transition"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.report-private-note",
+      "kind": "fewshot",
+      "name": "report-private-note",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.report-transition"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.asset-valid",
+      "kind": "fewshot",
+      "name": "asset-valid",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.asset-stale-version",
+      "kind": "fewshot",
+      "name": "asset-stale-version",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.fewshot.asset-sensitive-export",
+      "kind": "fewshot",
+      "name": "asset-sensitive-export",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:factory",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.tenant-scope",
+      "kind": "security",
+      "name": "tenant-scope",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.authority-binding",
+      "kind": "security",
+      "name": "authority-binding",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.approval-digest",
+      "kind": "security",
+      "name": "approval-digest",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.transaction-receipt",
+      "kind": "security",
+      "name": "transaction-receipt",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.model-egress",
+      "kind": "security",
+      "name": "model-egress",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.sandbox-isolation",
+      "kind": "security",
+      "name": "sandbox-isolation",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.signed-build",
+      "kind": "security",
+      "name": "signed-build",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.crypto-profile",
+      "kind": "security",
+      "name": "crypto-profile",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.data-minimization",
+      "kind": "security",
+      "name": "data-minimization",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.security.restore",
+      "kind": "security",
+      "name": "restore",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:security",
+      "sourceRef": "MT07",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.legal.competence",
+      "kind": "legal",
+      "name": "competence",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:legal",
+      "sourceRef": "MT03",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.legal.reuse",
+      "kind": "legal",
+      "name": "reuse",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:legal",
+      "sourceRef": "MT03",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.legal.privacy-purpose",
+      "kind": "legal",
+      "name": "privacy-purpose",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:legal",
+      "sourceRef": "MT03",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.legal.accessibility",
+      "kind": "legal",
+      "name": "accessibility",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:legal",
+      "sourceRef": "MT03",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.legal.ens-classification",
+      "kind": "legal",
+      "name": "ens-classification",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:legal",
+      "sourceRef": "MT03",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.legal.formal-record-boundary",
+      "kind": "legal",
+      "name": "formal-record-boundary",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:legal",
+      "sourceRef": "MT03",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.connector.dir3-mock",
+      "kind": "connector",
+      "name": "dir3-mock",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P1",
+      "dependencies": [
+        "gov.security.model-egress",
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:integration",
+      "sourceRef": "MT09-sources",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.connector.afirma-mock",
+      "kind": "connector",
+      "name": "afirma-mock",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P1",
+      "dependencies": [
+        "gov.security.model-egress",
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:integration",
+      "sourceRef": "MT09-sources",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.connector.sir-mock",
+      "kind": "connector",
+      "name": "sir-mock",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P1",
+      "dependencies": [
+        "gov.security.model-egress",
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:integration",
+      "sourceRef": "MT09-sources",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.connector.identity-mock",
+      "kind": "connector",
+      "name": "identity-mock",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.model-egress",
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:integration",
+      "sourceRef": "MT09-sources",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.connector.open311-mock",
+      "kind": "connector",
+      "name": "open311-mock",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.model-egress",
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.report-transition"
+      ],
+      "owner": "proposed:integration",
+      "sourceRef": "MT09-sources",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.connector.geojson-local",
+      "kind": "connector",
+      "name": "geojson-local",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.model-egress",
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.asset-version"
+      ],
+      "owner": "proposed:integration",
+      "sourceRef": "MT09-sources",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.connector.catalog-snapshot",
+      "kind": "connector",
+      "name": "catalog-snapshot",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [
+        "gov.security.model-egress",
+        "gov.security.tenant-scope"
+      ],
+      "testRefs": [
+        "gov.test.tenant-isolation"
+      ],
+      "owner": "proposed:integration",
+      "sourceRef": "MT09-sources",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.reservation-race",
+      "kind": "test",
+      "name": "reservation-race",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.reservation-idempotent",
+      "kind": "test",
+      "name": "reservation-idempotent",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.reservation-dst",
+      "kind": "test",
+      "name": "reservation-dst",
+      "cases": "A",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.report-transition",
+      "kind": "test",
+      "name": "report-transition",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.report-redirect",
+      "kind": "test",
+      "name": "report-redirect",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.report-visibility",
+      "kind": "test",
+      "name": "report-visibility",
+      "cases": "B",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.asset-version",
+      "kind": "test",
+      "name": "asset-version",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.asset-geometry",
+      "kind": "test",
+      "name": "asset-geometry",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.asset-export",
+      "kind": "test",
+      "name": "asset-export",
+      "cases": "C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.tenant-isolation",
+      "kind": "test",
+      "name": "tenant-isolation",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.approval-revocation",
+      "kind": "test",
+      "name": "approval-revocation",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.egress-denial",
+      "kind": "test",
+      "name": "egress-denial",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.restore",
+      "kind": "test",
+      "name": "restore",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.keyboard-flow",
+      "kind": "test",
+      "name": "keyboard-flow",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    },
+    {
+      "id": "gov.test.artifact-integrity",
+      "kind": "test",
+      "name": "artifact-integrity",
+      "cases": "A,B,C",
+      "version": "0.1.0-draft",
+      "status": "DRAFT",
+      "priority": "P0",
+      "dependencies": [],
+      "testRefs": [],
+      "owner": "proposed:qa",
+      "sourceRef": "MT02/MT01",
+      "license": "UNKNOWN",
+      "implementationRef": null
+    }
+  ]
+}

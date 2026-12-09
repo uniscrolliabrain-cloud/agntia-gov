@@ -1,0 +1,2 @@
+# MT09 — Pattern Factory
+Baseline 0c42ba67aa9def0c3f0620eafbcf6632c7693cea. [Cartera](01-portfolio.md) · [Registro JSON](02-registry.json) · [Manifiestos](03-manifest.md) · [Slices](04-slices.md) · [OpenAPI mock](05-mock-openapi.json) · [Interoperabilidad](06-connectors.md) · [UX](07-ux.md) · [Few-shots y pruebas](08-fixtures.md) · [Gates](09-gates.md). Todos DRAFT, sin código de producto ni pruebas ejecutadas.
