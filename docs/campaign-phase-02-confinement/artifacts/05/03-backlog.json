@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "baseline": "9c134ca6be2c76ef1da83d7944aa5866c39f23fe",
+  "status": "PROPOSED",
+  "blocks": [
+    {
+      "id": "C01",
+      "title": "Baseline y mapa efectivo",
+      "dependsOn": [],
+      "patchsets": [
+        "F2P01-01",
+        "F2P02-01",
+        "F2P03-01",
+        "F2P04-01"
+      ],
+      "gates": [
+        "F2-G0"
+      ],
+      "acceptance": "Inventario de capabilities, sinks, datos, configuración y suite funcional; un único SHA, derechos y revisión.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C02",
+      "title": "Perímetro y aislamiento",
+      "dependsOn": [
+        "C01"
+      ],
+      "patchsets": [
+        "F2P01-02",
+        "F2P01-03",
+        "F2P01-04",
+        "F2P01-05",
+        "F2P01-06"
+      ],
+      "gates": [
+        "F2-G1"
+      ],
+      "acceptance": "Zonas, sesión gestionada, mirror y cuarentena; destino interno, red/admission y admin separados.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C03",
+      "title": "PDP restrictivo y composición",
+      "dependsOn": [
+        "C01"
+      ],
+      "patchsets": [
+        "F2P02-02",
+        "F2P02-03",
+        "F2P02-04"
+      ],
+      "gates": [
+        "F2-G2"
+      ],
+      "acceptance": "Permisos monotónicos, startup fail-closed, authority y approval binding; ningún segundo PDP.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C04",
+      "title": "Efectos durables y proyección",
+      "dependsOn": [
+        "C02",
+        "C03"
+      ],
+      "patchsets": [
+        "F2P02-05",
+        "F2P02-06",
+        "F2P02-07"
+      ],
+      "gates": [
+        "F2-G2"
+      ],
+      "acceptance": "Claims, fences, revocación, scopes, modelo local, admin y evidencia atómica.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C05",
+      "title": "Aceptación de perímetro y kernel",
+      "dependsOn": [
+        "C02",
+        "C04"
+      ],
+      "patchsets": [
+        "F2P01-07",
+        "F2P02-08"
+      ],
+      "gates": [
+        "F2-G1",
+        "G2"
+      ],
+      "acceptance": "Pruebas N/K en lab y no regresión; aceptación independiente.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C06",
+      "title": "Custodia e intención de salida",
+      "dependsOn": [
+        "C05"
+      ],
+      "patchsets": [
+        "F2P03-02",
+        "F2P03-03"
+      ],
+      "gates": [
+        "F2-G3"
+      ],
+      "acceptance": "Objetos versionados, derechos, digest, manifest, autoridad y propósito.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C07",
+      "title": "Broker y canales",
+      "dependsOn": [
+        "C06"
+      ],
+      "patchsets": [
+        "F2P03-04",
+        "F2P03-05",
+        "F2P03-06"
+      ],
+      "gates": [
+        "F2-G3"
+      ],
+      "acceptance": "Grant único, reconciliación, destino exacto, retención y derechos.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C08",
+      "title": "Observer interno",
+      "dependsOn": [
+        "C05"
+      ],
+      "patchsets": [
+        "F2P04-02",
+        "F2P04-03",
+        "F2P04-04",
+        "F2P04-05",
+        "F2P04-06"
+      ],
+      "gates": [
+        "F2-G4"
+      ],
+      "acceptance": "Eventos, collector, minimización, feedback y experimentos internos.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C09",
+      "title": "Release de agregados y aceptación custodia",
+      "dependsOn": [
+        "C07",
+        "C08"
+      ],
+      "patchsets": [
+        "F2P03-07",
+        "F2P03-08"
+      ],
+      "gates": [
+        "F2-G3"
+      ],
+      "acceptance": "Integración específica con Observer/modelos; receptor mock y suite R; no permiso de producción.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C10",
+      "title": "Vista fundador y evolución gobernada",
+      "dependsOn": [
+        "C09"
+      ],
+      "patchsets": [
+        "F2P04-07",
+        "F2P04-08"
+      ],
+      "gates": [
+        "F2-G4"
+      ],
+      "acceptance": "Agregados autorizados, rollout y revocación; suite O y evaluación independiente.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C11",
+      "title": "Verificación integral",
+      "dependsOn": [
+        "C10"
+      ],
+      "patchsets": [
+        "F2P05-01",
+        "F2P05-02",
+        "F2P05-03"
+      ],
+      "gates": [
+        "F2-G5"
+      ],
+      "acceptance": "Ejecutar suites completas, regresión, restore, upgrades, revisión riesgos y expediente.",
+      "status": "NOT_STARTED"
+    },
+    {
+      "id": "C12",
+      "title": "Aceptación institucional Beta",
+      "dependsOn": [
+        "C11"
+      ],
+      "patchsets": [
+        "F2P05-04",
+        "F2P05-05"
+      ],
+      "gates": [
+        "F2-G5"
+      ],
+      "acceptance": "Onboarding, acuerdo, responsables, decisión GO/NO_GO y procedimiento de retirada.",
+      "status": "NOT_STARTED"
+    }
+  ]
+}

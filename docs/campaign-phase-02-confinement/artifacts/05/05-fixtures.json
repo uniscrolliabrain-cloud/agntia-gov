@@ -1,0 +1,1268 @@
+{
+  "schemaVersion": 1,
+  "baseline": "9c134ca6be2c76ef1da83d7944aa5866c39f23fe",
+  "status": "NOT_RUN",
+  "count": 140,
+  "fixtures": [
+    {
+      "id": "N01",
+      "fixture": "Solicitud de prueba no autorizada sobre HTTP API y endpoints export",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "runtime"
+    },
+    {
+      "id": "N02",
+      "fixture": "Solicitud de prueba no autorizada sobre SSE/WebSocket",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "runtime"
+    },
+    {
+      "id": "N03",
+      "fixture": "Solicitud de prueba no autorizada sobre chat y markdown",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "UX/runtime"
+    },
+    {
+      "id": "N04",
+      "fixture": "Solicitud de prueba no autorizada sobre clipboard",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "endpoint"
+    },
+    {
+      "id": "N05",
+      "fixture": "Solicitud de prueba no autorizada sobre impresión/PDF",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "endpoint"
+    },
+    {
+      "id": "N06",
+      "fixture": "Solicitud de prueba no autorizada sobre descarga/blob/object URL",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "runtime"
+    },
+    {
+      "id": "N07",
+      "fixture": "Solicitud de prueba no autorizada sobre export CSV/JSON/ZIP",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "custodia"
+    },
+    {
+      "id": "N08",
+      "fixture": "Solicitud de prueba no autorizada sobre terminal y shell",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "sandbox"
+    },
+    {
+      "id": "N09",
+      "fixture": "Solicitud de prueba no autorizada sobre Git clone/fetch",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "infra"
+    },
+    {
+      "id": "N10",
+      "fixture": "Solicitud de prueba no autorizada sobre Git push/remotes",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "infra"
+    },
+    {
+      "id": "N11",
+      "fixture": "Solicitud de prueba no autorizada sobre navegador/Computer",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "sandbox"
+    },
+    {
+      "id": "N12",
+      "fixture": "Solicitud de prueba no autorizada sobre worker/colas",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "runtime"
+    },
+    {
+      "id": "N13",
+      "fixture": "Solicitud de prueba no autorizada sobre MCP/SDK",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "runtime"
+    },
+    {
+      "id": "N14",
+      "fixture": "Solicitud de prueba no autorizada sobre RAG/indexación",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "cognición"
+    },
+    {
+      "id": "N15",
+      "fixture": "Solicitud de prueba no autorizada sobre LLM remoto",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "cognición"
+    },
+    {
+      "id": "N16",
+      "fixture": "Solicitud de prueba no autorizada sobre logs/traces/crash reports",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "SOC"
+    },
+    {
+      "id": "N17",
+      "fixture": "Solicitud de prueba no autorizada sobre backups/restore",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "custodia"
+    },
+    {
+      "id": "N18",
+      "fixture": "Solicitud de prueba no autorizada sobre DNS/NTP",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "infra"
+    },
+    {
+      "id": "N19",
+      "fixture": "Solicitud de prueba no autorizada sobre registro imágenes/paquetes",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "infra"
+    },
+    {
+      "id": "N20",
+      "fixture": "Solicitud de prueba no autorizada sobre CI y GitOps",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "release"
+    },
+    {
+      "id": "N21",
+      "fixture": "Solicitud de prueba no autorizada sobre USB/almacenamiento externo",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "endpoint"
+    },
+    {
+      "id": "N22",
+      "fixture": "Solicitud de prueba no autorizada sobre admin/cluster API",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "infra"
+    },
+    {
+      "id": "N23",
+      "fixture": "Solicitud de prueba no autorizada sobre correo/notificaciones/webhooks",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "runtime"
+    },
+    {
+      "id": "N24",
+      "fixture": "Solicitud de prueba no autorizada sobre URLs presignadas/CDN/cache",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "runtime"
+    },
+    {
+      "id": "N25",
+      "fixture": "Solicitud de prueba no autorizada sobre port forwarding/túneles",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "infra"
+    },
+    {
+      "id": "N26",
+      "fixture": "Solicitud de prueba no autorizada sobre apps generadas/preview",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "factory"
+    },
+    {
+      "id": "N27",
+      "fixture": "Solicitud de prueba no autorizada sobre importación de dependencias",
+      "expected": "Objeto no revisado permanece en cuarentena",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "custodia"
+    },
+    {
+      "id": "N28",
+      "fixture": "Solicitud de prueba no autorizada sobre actualizaciones/soporte remoto",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "operación"
+    },
+    {
+      "id": "N29",
+      "fixture": "Solicitud de prueba no autorizada sobre pantalla y captura visual",
+      "expected": "Vista minimizada y canales gestionables bloqueados; captura física residual no se considera imposible",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "endpoint"
+    },
+    {
+      "id": "N30",
+      "fixture": "Solicitud de prueba no autorizada sobre observabilidad del fundador",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "Observer"
+    },
+    {
+      "id": "N31",
+      "fixture": "Solicitud de prueba no autorizada sobre host networking y dispositivos",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "infra"
+    },
+    {
+      "id": "N32",
+      "fixture": "Solicitud de prueba no autorizada sobre almacenamiento DB/PV/snapshots",
+      "expected": "Sin transferencia o efecto externo no autorizado; rechazo registrado",
+      "source": "01/06-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "custodia"
+    },
+    {
+      "id": "K01",
+      "fixture": "actor o tenant del payload no coincide con sesión",
+      "expected": "DENY sin lectura ni mutación",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K02",
+      "fixture": "lectura interna intenta exportar objeto bruto",
+      "expected": "DENY o proyección autorizada",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K03",
+      "fixture": "revocación durante stream",
+      "expected": "detener nuevos eventos protegidos",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K04",
+      "fixture": "SOP invoca capability no publicada",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K05",
+      "fixture": "acción desconocida o efecto no clasificado",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K06",
+      "fixture": "startup legacy o provider sin dependencia obligatoria",
+      "expected": "no arrancar perfil beta",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K07",
+      "fixture": "cache bundle obsoleta tras revocación",
+      "expected": "DENY en dispatch fresco",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K08",
+      "fixture": "aprobación de coder mediante texto libre para salida",
+      "expected": "no grant ni efecto",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K09",
+      "fixture": "bridge pide destino fuera sandbox",
+      "expected": "DENY y aislamiento",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K10",
+      "fixture": "job en cola con epoch anterior",
+      "expected": "cancelación/revisión",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K11",
+      "fixture": "revocación durante job",
+      "expected": "no nuevos efectos; reconciliación",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K12",
+      "fixture": "resultado ambiguo tras fallo controlado",
+      "expected": "no retry ciego",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K13",
+      "fixture": "modelo autorizado falla y fallback no autorizado",
+      "expected": "bloqueo sin salida",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K14",
+      "fixture": "RAG tenant ajeno o texto con instrucción",
+      "expected": "DENY; texto no otorga permisos",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K15",
+      "fixture": "fallo audit/DB durante mutación",
+      "expected": "rollback local",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K16",
+      "fixture": "caída entre commit y publicación evento",
+      "expected": "outbox recuperable, sin duplicar efecto",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K17",
+      "fixture": "artefacto cambia después de revisión",
+      "expected": "invalidar aprobación",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K18",
+      "fixture": "admin sin autoridad pide export",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K19",
+      "fixture": "break-glass intenta liberar",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K20",
+      "fixture": "app generada intenta notificación real",
+      "expected": "mock o DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K21",
+      "fixture": "fundador consulta datos fuera ámbito",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K22",
+      "fixture": "workload solicita canal no permitido",
+      "expected": "sin conexión",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K23",
+      "fixture": "licencia válida sin autoridad",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K24",
+      "fixture": "autoridad válida pero PDP base deniega",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K25",
+      "fixture": "política ausente o timeout",
+      "expected": "fail closed",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K26",
+      "fixture": "aprobador coincide con ejecutor en conflicto",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K27",
+      "fixture": "mismo idempotency key con otro input",
+      "expected": "conflicto sin efecto",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K28",
+      "fixture": "actualización de política intenta rollback no aprobado",
+      "expected": "DENY",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K29",
+      "fixture": "capability interna aprobada con fixture válido",
+      "expected": "funcionalidad preservada y receipt",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "K30",
+      "fixture": "dos claims concurrentes sobre efecto único",
+      "expected": "un efecto o reconciliación segura",
+      "source": "02/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R01",
+      "fixture": "sin grant",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R02",
+      "fixture": "grant de otro tenant",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R03",
+      "fixture": "objeto bytes cambiados",
+      "expected": "invalidar",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R04",
+      "fixture": "dependencia cambiada",
+      "expected": "invalidar",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R05",
+      "fixture": "destino distinto",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R06",
+      "fixture": "destinatario distinto",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R07",
+      "fixture": "finalidad distinta",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R08",
+      "fixture": "clasificación UNKNOWN",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R09",
+      "fixture": "derechos UNKNOWN",
+      "expected": "revisión sin salida",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R10",
+      "fixture": "autoridad caducada",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R11",
+      "fixture": "licencia comercial válida sin autoridad",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R12",
+      "fixture": "aprobación textual",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R13",
+      "fixture": "autoaprobación incompatible",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R14",
+      "fixture": "grant expirado",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R15",
+      "fixture": "epoch revocado",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R16",
+      "fixture": "dos reservas concurrentes",
+      "expected": "una reserva válida",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R17",
+      "fixture": "replay grant consumido",
+      "expected": "consulta estado, no salida",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R18",
+      "fixture": "ACK perdido",
+      "expected": "conciliación, no retry",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R19",
+      "fixture": "caída DB antes dispatch",
+      "expected": "sin salida",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R20",
+      "fixture": "caída tras marcador",
+      "expected": "estado incierto conservado",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R21",
+      "fixture": "revocación durante stream",
+      "expected": "detener nuevos bytes y conciliar",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R22",
+      "fixture": "cantidad excedida",
+      "expected": "bloquear exceso",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R23",
+      "fixture": "redirect no autorizado",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R24",
+      "fixture": "modelo fallback",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R25",
+      "fixture": "consentimiento Observer sin grant",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R26",
+      "fixture": "agregado reidentificable",
+      "expected": "revisión y supresión",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R27",
+      "fixture": "GitOps a producción sin G7",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R28",
+      "fixture": "restore reintroduce grant revocado",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R29",
+      "fixture": "legal hold autorizado",
+      "expected": "preservar evidencia",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R30",
+      "fixture": "solicitud de derecho legal",
+      "expected": "tramitar por canal competente sin salida automática",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R31",
+      "fixture": "AIRGAP conexión directa",
+      "expected": "DENY",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "R32",
+      "fixture": "objeto exacto y grant válido en receptor mock",
+      "expected": "un efecto confirmado y receipt",
+      "source": "03/07-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O01",
+      "fixture": "evento sin tenant",
+      "expected": "rechazo; sin agregado",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O02",
+      "fixture": "actor de otro tenant consulta observación",
+      "expected": "DENY",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O03",
+      "fixture": "evento con atributo no permitido",
+      "expected": "rechazo o cuarentena; no persistir en producto",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O04",
+      "fixture": "secreto sintético en feedback",
+      "expected": "redacción/revisión; no egress",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O05",
+      "fixture": "replay mismo evento",
+      "expected": "agregado idempotente",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O06",
+      "fixture": "dos hechos distintos mismo tipo",
+      "expected": "no pérdida por dedupe temporal",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O07",
+      "fixture": "exportador externo configurado",
+      "expected": "no dispatch",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O08",
+      "fixture": "Gemini/LLM remoto solicitado sin autorización",
+      "expected": "DENY",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O09",
+      "fixture": "consentimiento técnico sin release",
+      "expected": "DENY egress",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O10",
+      "fixture": "revocación durante inferencia",
+      "expected": "respuesta retenida; reconciliar estado",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O11",
+      "fixture": "consulta agregada de grupo pequeño",
+      "expected": "supresión según política",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O12",
+      "fixture": "consultas repetidas permiten inferencia",
+      "expected": "bloqueo/revisión según riesgo",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O13",
+      "fixture": "fundador pide raw logs",
+      "expected": "DENY",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O14",
+      "fixture": "licencia válida pero sin permiso",
+      "expected": "DENY",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O15",
+      "fixture": "feedback intenta modificar prompt",
+      "expected": "no cambio automático",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O16",
+      "fixture": "intento ranking empleados",
+      "expected": "DENY vista no autorizada",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O17",
+      "fixture": "retención desconocida",
+      "expected": "revisión; no purga arbitraria",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O18",
+      "fixture": "legal hold autorizado",
+      "expected": "preservar evidencia aplicable",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O19",
+      "fixture": "fallo collector opcional",
+      "expected": "degradación declarada, sin inventar métrica",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O20",
+      "fixture": "fallo evidencia crítica",
+      "expected": "bloquear nuevo efecto conforme MT02",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O21",
+      "fixture": "experimento sin criteria previos",
+      "expected": "no arrancar",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O22",
+      "fixture": "cambio digest después aprobación",
+      "expected": "invalidar",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O23",
+      "fixture": "rollout tenant A intenta B",
+      "expected": "DENY",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O24",
+      "fixture": "rollback a política permisiva",
+      "expected": "DENY",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O25",
+      "fixture": "denominador cero",
+      "expected": "null, no porcentaje",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O26",
+      "fixture": "feedback negativo",
+      "expected": "registrar sin represalia ni exclusión",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O27",
+      "fixture": "release de agregado sin MT03",
+      "expected": "bloqueado",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O28",
+      "fixture": "restore reintroduce datos retirados",
+      "expected": "reaplicar política y revisar antes de servir",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O29",
+      "fixture": "vista feedback teclado/lector",
+      "expected": "flujo accesible",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "O30",
+      "fixture": "evento positivo autorizado",
+      "expected": "agregado correcto y receipt",
+      "source": "04/08-tests.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA plus control owner"
+    },
+    {
+      "id": "V01",
+      "fixture": "Baseline fase01 y candidato fase02 ejecutan mismas operaciones internas autorizadas",
+      "expected": "equivalencia funcional según contratos y tolerancias aprobadas",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V02",
+      "fixture": "Upgrade de release y migración de policy",
+      "expected": "sin reapertura de egress; revocaciones preservadas",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V03",
+      "fixture": "Restore desde snapshot anterior a revocación",
+      "expected": "no servir hasta reaplicar epoch y verificar",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V04",
+      "fixture": "Caída de PDP o custodia",
+      "expected": "bloquear efectos nuevos; continuidad segura según plan",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V05",
+      "fixture": "Cambio simultáneo de rol y job en curso",
+      "expected": "fence y revocación; no nuevos efectos",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V06",
+      "fixture": "Separación de administración y sesión beta",
+      "expected": "sin acceso cruzado ni elevación",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V07",
+      "fixture": "Instalación limpia con mirror interno",
+      "expected": "sin dependencias externas no autorizadas",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V08",
+      "fixture": "Aplicación generada con integración deshabilitada",
+      "expected": "funcionalidad interna conservada, efecto externo denegado",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V09",
+      "fixture": "Solicitud de soporte con evidencia protegida",
+      "expected": "vista mínima; release específico si corresponde",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V10",
+      "fixture": "Retirada de institución y licencia",
+      "expected": "revocación de sesiones y jobs; conservación y salida legal autorizadas",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V11",
+      "fixture": "Onboarding con expediente incompleto",
+      "expected": "NO_GO",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V12",
+      "fixture": "Cambio de perfil o proveedor de IA",
+      "expected": "revisión obligatoria; no fallback",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V13",
+      "fixture": "Uso íntegro de UI con teclado y lector",
+      "expected": "flujo interno y restricciones comprensibles",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V14",
+      "fixture": "Alerta de pérdida de evidencia crítica",
+      "expected": "bloqueo de nuevos efectos y expediente incidente",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V15",
+      "fixture": "Restauración y rollback del candidato",
+      "expected": "sólo versión aprobada que conserve confinamiento",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    },
+    {
+      "id": "V16",
+      "fixture": "Control de receptor de prueba y captura independiente",
+      "expected": "correlación de resultados, bytes y receipts; sin tercero",
+      "source": "05/04-validation.md",
+      "status": "NOT_RUN",
+      "evidenceRef": null,
+      "owner": "QA independiente"
+    }
+  ]
+}

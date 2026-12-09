@@ -1,0 +1,3 @@
+# F2 MT05 — Cierre conceptual
+Baseline 9c134ca6be2c76ef1da83d7944aa5866c39f23fe. [Convergencia](01-convergence.md) · [Backlog maestro](02-backlog.md) · [Grafo JSON](03-backlog.json) · [Validación](04-validation.md) · [Registro de fixtures JSON](05-fixtures.json) · [Gates](06-gates.md) · [Onboarding y operación](07-beta.md) · [Expediente sintético](08-dossier.json) · [Handoff](09-handoff.md).
+Campaña 5/5 documental READY_FOR_REVIEW parcial. Todos gates efectivos OPEN. Fase01 completa aún no disponible; no comenzar construcción ni beta.

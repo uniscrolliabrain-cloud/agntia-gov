@@ -12,3 +12,5 @@ Fase 01 desarrollo funcional → Fase 02 confinamiento verificado → GOV Pro Be
 - 5. Verificación integral y preparación GOV Pro Beta: [prompt](prompts/05.md) · [informe](reports/05.md)
 
 [Mandato y decisiones](01-MANDATE.md) · [Protocolo](02-PROTOCOL.md) · [Gates](03-GATES.md) · [Bitácora](04-LOG.md). Cada turno produce artifacts/NN y actualiza informe/bitácora. No afirmar completado hasta publicar evidencia.
+## Cierre
+5/5 informes publicados. [Plan maestro fase02 y GOV Pro Beta](artifacts/05/00-INDEX.md). F2-G0–5 OPEN; no ejecución automática.

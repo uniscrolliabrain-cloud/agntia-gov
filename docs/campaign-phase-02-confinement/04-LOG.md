@@ -7,3 +7,5 @@
 2026-12-09 — MT04 entrada a7f4ed35368d330b5555ef861206ab5e3686b1f7; solicitado explícitamente antes de MT03, que sigue NOT_STARTED. 10 artefactos, 24 eventos, 16 métricas, 30 fixtures NOT_RUN, 12 hallazgos, 8 patchsets. F2-G4 OPEN; egress bloqueado por F2-G3 pendiente. Próximo pendiente MT03 y luego MT05. Sin código ni clon.
 
 2026-12-09 — MT03 entrada 91ce7da9a965b11395eda0f86a5fea0b7d6092ad; recuperado pendiente tras MT04. 10 artefactos, 12 canales, 32 fixtures NOT_RUN, 12 hallazgos, 8 patchsets. F2-G3 OPEN; MT04 reconciliado documentalmente, no autorización de egreso. Próximo MT05. Sin código ni clon.
+
+2026-12-09 — MT05 entrada 9c134ca6be2c76ef1da83d7944aa5866c39f23fe; 10 artefactos, 12 bloques, 36 paquetes, 140 fixtures NOT_RUN, seis gates OPEN. Campaña conceptual 5/5 READY_FOR_REVIEW parcial. Sin cambios agente ni beta. Próximo C01 sólo tras fase01 completa y autorización.

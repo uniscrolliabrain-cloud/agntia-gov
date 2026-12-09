@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "example": true,
+  "synthetic": true,
+  "baseline": "9c134ca6be2c76ef1da83d7944aa5866c39f23fe",
+  "phase01Sha": null,
+  "phase02Sha": null,
+  "institutionRef": "fixture:institution-a",
+  "scope": "SYNTHETIC_LAB_ONLY",
+  "authorityRef": null,
+  "agreementRef": null,
+  "licenseRef": null,
+  "privacyReviewRef": null,
+  "securityReviewRef": null,
+  "retentionPolicyRef": null,
+  "incidentPlanRef": null,
+  "exitPlanRef": null,
+  "tests": {
+    "catalogRef": "05-fixtures.json",
+    "expected": 140,
+    "executed": 0,
+    "passed": 0,
+    "failed": 0,
+    "notRun": 140
+  },
+  "gates": [
+    {
+      "id": "F2-G0",
+      "status": "OPEN",
+      "evidenceRefs": [],
+      "reviewerRef": null
+    },
+    {
+      "id": "F2-G1",
+      "status": "OPEN",
+      "evidenceRefs": [],
+      "reviewerRef": null
+    },
+    {
+      "id": "F2-G2",
+      "status": "OPEN",
+      "evidenceRefs": [],
+      "reviewerRef": null
+    },
+    {
+      "id": "F2-G3",
+      "status": "OPEN",
+      "evidenceRefs": [],
+      "reviewerRef": null
+    },
+    {
+      "id": "F2-G4",
+      "status": "OPEN",
+      "evidenceRefs": [],
+      "reviewerRef": null
+    },
+    {
+      "id": "F2-G5",
+      "status": "OPEN",
+      "evidenceRefs": [],
+      "reviewerRef": null
+    }
+  ],
+  "decision": "NO_GO",
+  "reasons": [
+    "Phase 01 baseline not approved",
+    "All tests NOT_RUN",
+    "No institutional authorization"
+  ],
+  "productionAuthorized": false,
+  "externalTransferAuthorized": false
+}
