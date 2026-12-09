@@ -1,0 +1,3 @@
+# F2 MT04 — Observer institucional
+Baseline a7f4ed35368d330b5555ef861206ab5e3686b1f7. [Evidencia](01-sources-upstream.md) · [Arquitectura](02-observer.md) · [Eventos](03-events.md) · [Métricas](04-metrics.md) · [Colaboración](05-governance.md) · [UX](06-ux.md) · [Experimentos](07-experiments.md) · [Pruebas](08-tests.md) · [Patchsets](09-patchsets.md).
+MT03 sigue NOT_STARTED al comenzar; MT04 ejecutado por instrucción expresa, sin saltar dependencias de aceptación. Todo egreso bloqueado hasta F2-G3. Diseño PROPOSAL, F2-G4 OPEN.

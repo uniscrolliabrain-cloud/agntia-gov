@@ -1,0 +1,12 @@
+# Fuentes y contratos
+Consulta 2026-12-09. Fuentes públicas HTML: https://www.boe.es/buscar/doc.php?id=BOE-A-2018-16673 (LOPDGDD art87, intimidad trabajadores/empleados públicos); https://www.aepd.es/preguntas-frecuentes/3-tratamiento-de-datos-en-el-ambito-laboral (minimización y confidencialidad, responsabilidades). No dictamen; revisar texto consolidado y RGPD arts5,6,25,28,32,35 y normativa sectorial según finalidad antes de piloto; estos últimos son referencias candidatas, no lectura integral. No usar consentimiento laboral como base universal. No análisis PDF.
+Lectura directa selectiva sobre agente SHA 0643edc9e33653ae78be727fde6eafa4c5b5e4e6; base https://github.com/uniscrolliabrain-cloud/agente/blob/0643edc9e33653ae78be727fde6eafa4c5b5e4e6/
+| ID | Ruta relativa apps/server/src/engine/ | Evidencia y decisión |
+|---|---|---|
+| O01 | events/bus.ts L1–94 | schema registry, causal envelope, actor/service principal, tenant opcional en EmitOptions, dedupe temporal explícita y receipt; exigir tenant explícito y causalidad para beta; no dedupe hechos distintos |
+| O02 | observer/admission.ts L1–67 | pin de payload/consent, assertCurrent, lane y estados inciertos; reusar admission, no confundir revocación con recuperación de bytes enviados |
+| O03 | observer/composition.ts L1–45 | composición transport Gemini, sin history egress, digest exacto y autorización repetida; adaptar a inferencia local por defecto, no activar remoto |
+| O04 | observer/egress-policy.ts L7–57 | provider literal google, corpus, purpose, expiración, transaction y CAS; ampliar referencia de proveedor aprobado sin permitir salida por consentimiento técnico solo |
+| O05 | events/exporters/otel.ts L5–67 | métricas agrupadas stage/status, instanceId y POST HTTPS; endpoint de bootstrap no garantiza destino autorizado; collector interno y egress bloqueado |
+| O06 | events/retention.ts L12–55 | reglas de 7/30/90/180/365 días y default90; razones históricas no prueban obligación legal; revisar política por finalidad, conservación y tenant |
+Árbol histórico no truncado consultado: existen exporters/kafka.ts, sentry.ts, consumers/notifications.ts, observer/history.ts, dossier.ts, runtime-binding.ts, diagnostic-session.ts; no se leyeron sus implementaciones en este turno. Inventario real de sinks pendiente. No afirmar HEAD actual o clon futuro.
