@@ -14,3 +14,6 @@ Entrada 7ea07fe7ef924f10bb5a5b1ff02e59c7824805cf. 8 artefactos, informe 04. 10 r
 
 ## MT05 — 2026-12-09
 Entrada 846554c915a5f0f6891c93bba9759aad22adb680. 10 artefactos, informe 05; BOM 18 candidatos, cuatro perfiles, 22 pruebas NOT_RUN, 12 hallazgos. OCP4.20 referencia candidata; soporte exacto, GPU, DB y cualificación pendientes. G0/G1/G2 OPEN. Próximo MT06 cognición multimodelo. Sin infraestructura adquirida ni cambios upstream.
+
+## MT06 — 2026-12-09
+Entrada f898df4973e1fe5fd95eaf4cfca3d76f7b832fc7. 9 artefactos, informe 06; 9 modelos locales, 7 canales remotos, 7 hallazgos upstream, 12 riesgos, 24 fixtures NOT_RUN. Benchmark propuesto, ningún proveedor aprobado. G0–G5 OPEN. Próximo MT07. Sin cambios upstream ni inferencia real.

@@ -1,0 +1,2 @@
+# MT06 — Cognición multimodelo
+[Catálogo](01-catalog.md) · [Admisión](02-admission.md) · [Upstream](03-upstream.md) · [Router](04-router.md) · [RAG](05-rag.md) · [Benchmark](06-benchmark.md) · [Capacidad](07-capacity.md) · [Gates](08-gates.md). Todo candidato o propuesta. Consulta 2026-12-09; no contratación, ejecución ni aprobación de proveedores.

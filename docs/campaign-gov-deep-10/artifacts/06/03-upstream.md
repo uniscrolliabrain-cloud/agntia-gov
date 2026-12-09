@@ -1,0 +1,12 @@
+# Auditoría focal de contratos existentes
+Baseline agente 0643edc9e33653ae78be727fde6eafa4c5b5e4e6 fijado MT01; no afirmar HEAD actual. Lectura estática selectiva por API. Rutas enlazables en https://github.com/uniscrolliabrain-cloud/agente/tree/0643edc9e33653ae78be727fde6eafa4c5b5e4e6 .
+|ID|Ruta y líneas observadas|Hallazgo y adaptación propuesta|
+|---|---|---|
+|U01|apps/server/src/kernel/config/provider-spec.ts:12–19|provider enum google/anthropic/openai/openrouter/meta, apiKey y baseUrl opcional; añadir referencia admisión y secreto resuelto en servidor, no duplicar schema; baseUrl no acredita región|
+|U02|apps/server/src/engine/model-chain.ts:39–46|envApiKeyFor permite fallback OpenAI→OpenRouter key; GOV debe impedir credencial/canal no autorizado; no afirmar explotación|
+|U03|apps/server/src/engine/model-chain.ts:79–88,104–113,155–176|cadena tenant/config/fallback y circuit/bulkhead; filtrar previamente y revalidar cada intento; no asumir maxProfile suficiente, ni global fallback permitido|
+|U04|apps/server/src/engine/cognition/v2/provider.ts:8–12,40–44|StreamingProvider/SlowProvider y restricción texto en ruta observada; conservar propuestas tipadas y no habilitar tool execution directa|
+|U05|apps/server/src/code/providers.ts:1–7,25–36|CLI OpenRouter/Muse, catálogo y env/allowlist; falta dialecto local/regional verificado, labels no son identificadores; no llamar certificado jurídico|
+|U06|apps/server/src/engine/embeddings.ts:5,27–40|Google endpoint por defecto y key override; adaptar servicio local sin fallback externo; proteger URL/logs y secretos|
+|U07|apps/server/src/engine/cognition/v2/rag.ts:17–22,47–68|PreparedRagContext refs tenant/actor/source/version, proyección/revocación; extender metadatos jurídicos por referencia, no crear memoria paralela; revisar ACL completa|
+No se leyeron todos los consumidores ni wiring. Antes de patchset enumerar imports/direct calls, rutas observer/model/provider, worker, coder subprocess y SDKs; pruebas de egress y defaults. MT01 detectó scope legacy/transacción opcional. Propuesta: una frontera de admisión común reutilizada por lanes y procesos, no segundo PDP. SecretRef en broker, nunca prompt ni CLI args; entornos subprocess mínimos. Sin cambios upstream.
