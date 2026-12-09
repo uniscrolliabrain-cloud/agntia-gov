@@ -1,3 +1,5 @@
 # Bitácora compartida
 ## Inicialización
-Baseline 2364856. Inventario 46 documentos, auditoría de coherencia inicial, nueva campaña 10 prompts/10 informes NOT_STARTED. G0 OPEN. No código ni tests ejecutados. Próximo 01 convergencia upstream. No reanudar MT06 antiguo en paralelo sin coordinación.
+Baseline 2364856. Inventario 46 documentos, auditoría de coherencia inicial, nueva campaña 10 prompts/10 informes NOT_STARTED. G0 OPEN. No código ni tests ejecutados. No reanudar MT06 antiguo en paralelo sin coordinación.
+## MT01 — 2026-12-09
+Entrada GOV c8c978847800b0a39df3dfdede11e0709b351e4f; upstream agente 0643edc9e33653ae78be727fde6eafa4c5b5e4e6, coder ac22151b359c26cc9f7bf812ea9831ea870bca71, cyber 5b89e624051d04f7416b4b1b4c8d673ea5bff402. Árboles completos, lectura estática selectiva. Publicados 7 artefactos, informe 01 y esta entrada. Hallazgo decisivo: motor coding en agente; coder instalación técnica solamente; cyber lectura gobernada, no GO productivo. ADR composición versionada PROPOSED, G0/G1 OPEN, pruebas NOT_RUN. Próximo MT02 ontología y realidad municipal. No modificar upstream; faltan revisión completa y ejecución.

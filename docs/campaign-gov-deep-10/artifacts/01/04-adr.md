@@ -1,0 +1,14 @@
+# ADR GOV-001 — Integración por composición versionada
+Estado PROPOSED, requiere aprobación y prueba. Contexto: agente es monorepo operativo en evolución; agntia-coder es distribución técnica sin biblioteca implementada; cyber es servicio separado con SDK y adaptador parent. GOV es vertical de ingeniería pública, no nuevo motor.
+| Alternativa | Beneficio | Riesgo |
+|---|---|---|
+| Fork permanente | independencia inmediata | divergencia de kernel, parches seguridad duplicados y contratos incompatibles |
+| Vertical instalable en agente | reutilización máxima del wiring | acoplamiento a producto empresarial y dependencias ajenas, necesidad de contrato de montaje real |
+| Composición versionada + distribución GOV | núcleo único, overlays institucionales, releases auditables | exige pipeline, compatibilidad y posible refactor upstream autorizado |
+Recomendación: tercera, usando checkout del SHA fijado como base de integración desechable si necesario; no copiar repos enteros ni secretos. Conservar código upstream con trazabilidad y licencias; paquetes/servicios por puerto existente. Si host exige nombre agente, no cambiar identidad silenciosamente; adaptar manifest con acuerdo upstream o distribuir host compatible. No se ha verificado build ni instalador GOV.
+## Precedencia canónica
+D01 gates/fases reemplaza calendario de foundation/11 y research/05. D03 multimodelo prevalece sobre exclusión de APIs remotas: airgap local, connected remoto institucional europeo autorizado, restricted sin egress de runtime salvo redefinición formal. D02 OpenShift referencia, Kubernetes equivalencia probada. D04 crypto híbrida exigida por perfil autorizado; laboratorio separado y bloqueo de perfil productivo sin autorización. D05 kernel único, RAG no autoridad, runtime única ruta de efectos. D06 PMV sintético; reutilización previa según aplicabilidad. D07 campaña 10 reemplaza MT06–12 anteriores; no borrar historia.
+## Árbol propuesto, no creado
+agntia-gov/{docs,contracts/gov,policy-packs,knowledge,ontology,factory/gov,adapters/{code,models,public-services,crypto},distribution/{openshift,kubernetes},verification,evidence-fixtures}. No apps/server/kernel duplicado. Host integrado utiliza packages/domain y engine existentes. Posibles packages GOV sólo después de verificar packaging; no dar por hecho que hay exports independientes. Las apps generadas son repos/artefactos separados con manifiesto y expedientes; no comparten DB de control automáticamente.
+## Cambios de upstream
+Sólo PR autorizados posteriores y revisados. Fijar SHA, lockfile, manifests, firmas, BOM y versionado. Probar actualización y regresión antes de promover. Separar overlays privados de repositorio público, no publicar información institucional.
