@@ -1,0 +1,2 @@
+# MT08 — Criptoagilidad y confianza digital
+Baseline 1cadbd8964d6cb36e6f885fa0bd25071058bdd92. [Fuentes](01-sources.md) · [Perfiles](02-profiles.md) · [Matriz](03-matrix.md) · [CBOM](04-cbom.md) · [ADR y contratos](05-adr.md) · [Migración](06-migration.md) · [Pruebas](07-tests.md) · [Gates](08-gates.md). Todo diseño PROPOSAL, pruebas NOT_RUN.

@@ -20,3 +20,6 @@ Entrada f898df4973e1fe5fd95eaf4cfca3d76f7b832fc7. 9 artefactos, informe 06; 9 mo
 
 ## MT07 — 2026-12-09
 Entrada 276c6a0715bae4b3172ebb61c2948fb1c68d948d. 10 artefactos e informe 07; 48 medidas candidatas, 12 registros cualificación, 20 amenazas, 22 fixtures NOT_RUN, 8 playbooks. 2 fichas CCN verificadas, certificados/PES originales no revisados. G0–G5/G7 OPEN; sin cambios upstream. Próximo MT08.
+
+## MT08 — 2026-12-09
+Entrada 1cadbd8964d6cb36e6f885fa0bd25071058bdd92. 9 artefactos e informe08; 16 referencias, 14 candidatos técnicos, 16 activos CBOM, 24 fixtures NOT_RUN, 12 hallazgos. RFC10024 y hoja nacional CCN contrastados; autorización y certificados/PES pendientes. G0/G1/G2/G5/G7 OPEN. Próximo MT09. Sin cambios upstream.
