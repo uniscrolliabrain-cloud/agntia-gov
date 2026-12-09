@@ -1,0 +1,8 @@
+# Visión, misión y límites
+La Administración del futuro no solamente compra tecnología: tiene la capacidad de crearla. Agntia GOV convierte necesidades de servicio público en software mantenible bajo control institucional. No sustituye a secretaría, intervención, responsables de seguridad, DPD ni órganos competentes. Democratiza la ingeniería, no delega potestades públicas.
+## Usuarios
+Técnico municipal: describe necesidad y valida flujos. Responsable funcional: requisitos y aceptación. Informática: arquitectura, integraciones y operación. Seguridad: riesgo, categoría y excepciones. DPD: privacidad. Secretaría: procedimiento y competencia. Contratación: adquisición y derechos. Ciudadanía: beneficiaria, no sujeto experimental.
+## Producto
+Entorno conversacional, diseñador de procesos, catálogo reutilizable, repositorio de código, preview aislada, laboratorio de pruebas, expediente técnico exportable, centro de aprobaciones y mantenimiento. Modalidades: municipal, diputación/cabildo compartido, autonómico, europeo, soberano. Separar SaaS de desarrollo del software generado, sus datos y sus responsables.
+## Valores
+Servicio público, soberanía tecnológica, accesibilidad, transparencia, proporcionalidad, seguridad, reutilización, neutralidad, auditabilidad y reversibilidad. No prometer legalidad automática. PMV con datos sintéticos, sin decisiones administrativas vinculantes ni producción real. El usuario conserva código, datos y capacidad de salida.

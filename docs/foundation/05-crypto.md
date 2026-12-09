@@ -1,0 +1,12 @@
+# Sustrato criptográfico híbrido poscuántico
+No generar primitivas propias. Emplear bibliotecas maduras, perfiles aprobados, interoperabilidad probada y custodia institucional. El objetivo es que cada aplicación herede protección criptográfica adecuada y capacidad de migración, no imponer algoritmos sin autorización.
+## Inventario y perfiles
+CBOM de protocolos, algoritmos, certificados, claves, librerías, endpoints, datos y vida útil. Identificar harvest-now-decrypt-later. Perfiles: baseline autorizado, híbrido experimental aislado, híbrido producción autorizado, legado temporal con fecha de retirada. Cada release documenta cobertura y excepciones.
+## Candidatos técnicos
+ML-KEM (FIPS 203), ML-DSA (FIPS 204), SLH-DSA (FIPS 205); ECDHE+ML-KEM mediante protocolo híbrido especificado y soportado; TLS 1.3, AES-256-GCM según perfil; KMS/HSM. Verificar RFC vigente, guías CCN y autorización concreta antes de producción. KEM no es cifrado directo de datos. Intercambio híbrido no vuelve poscuántica la autenticación clásica. Firmas administrativas y eIDAS no se sustituyen unilateralmente.
+## Arquitectura
+CryptoProvider con operaciones tipadas de establecimiento de claves, AEAD, firma/verificación y gestión de referencias de claves; policy resolver por propósito/tenant/entorno; claves no exportables cuando proceda; envelopes versionados, associated data, nonce único, rotación y revocación. Prohibir downgrade silencioso; negociación explícita registrada, política fail-closed para perfiles obligatorios.
+## Validación
+Vectores oficiales, interoperabilidad cliente/servidor, expiración y rotación, recuperación, pruebas de downgrade, tamaño/latencia, compatibilidad HSM, migración de datos y rollback compatible. No incluir material secreto en evidencias. Separar autenticación, transporte, reposo, backups, firma artefactos y firma legal.
+## Hoja de ruta
+Inventariar → clasificar longevidad y riesgo → PoC híbrida → revisar compatibilidad y autorización → piloto → migración gradual → monitorización y retirada. Fuentes: https://csrc.nist.gov/ ; https://www.ietf.org/ ; https://www.ccn-cert.cni.es/ . Verificar versiones y calendario oficial; no se ha verificado aquí una hoja de ruta concreta.
