@@ -1,0 +1,10 @@
+# Correcciones y vigencia
+- AI Act: no congelar versión 2024. Reglamento 2026/1744 (DOUE 24/07/2026) modifica art113; extractos EUR-Lex confirman capítulo III secciones 1–3 para alto riesgo art6.2/anexo III 02/12/2027 y art6.1/anexo I 02/08/2028. No generalizar a todas las obligaciones: revisar art113 completo, transitorias y art50. Acceso directo al consolidado bloqueado. Estado de otras fechas UNKNOWN hasta revisión íntegra. Fuentes S11/S12.
+- CRA: art71 texto indexado confirma aplicación general 11/12/2027, art14 desde 11/09/2026, capítulo IV desde 11/06/2026; comprobar ámbito y transición art69 por producto. No aplazar reporting aplicable hasta 2027. S13.
+- ENS art11 trata diferenciación de responsabilidades; art13 concreta funciones y medidas compensatorias excepcionales justificadas. No convertir separación de funciones en prohibición absoluta de acumulación de puestos en toda entidad; política de producto puede ser más estricta, etiquetada como tal. Art38 se refiere a conformidad. S01.
+- ENI art17 directorios; Ley40 art157 reutilización disponible total/parcial y excepción motivada por eficiencia conforme al texto histórico consultado. Revalidar redacción actual íntegra antes de activar. S02/S04.
+- Ley40 arts41–42 actuación automatizada y firma; RD203 remite al régimen local DA8 RD128. No aplicar mecánicamente autorización prevista para ámbito estatal. S04–06.
+- RD1112 art15 declaración accesibilidad: actualización anual como mínimo o tras revisión según disposición; no equiparar declaración con certificación. S07.
+- NIS2: búsqueda no permitió confirmar transposición española mediante fuente oficial actual; UNKNOWN, no concluir que existe o no. Revisar BOE y Comisión antes de piloto.
+- La referencia de búsqueda Ley 3/2026 cabildos no se incorpora: no se ha verificado jurisdicción; evitar confusión con Ley canaria 8/2015.
+Fechas jurídicas son datos del compilador, no calendario de construcción. Estas precisiones refinan research/mt02/01 y foundation/03, sin borrar sus versiones.
