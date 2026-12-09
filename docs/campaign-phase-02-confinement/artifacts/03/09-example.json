@@ -1,0 +1,23 @@
+{
+  "example": true,
+  "synthetic": true,
+  "status": "REVIEW_REQUIRED",
+  "tenantRef": "fixture:municipality-a",
+  "objectRef": "fixture:reservation-build",
+  "digest": null,
+  "manifestDigest": null,
+  "destinationRef": "fixture:internal-test-receiver",
+  "purposeRef": "fixture:review",
+  "authorityRef": null,
+  "approvalRef": null,
+  "grantRef": null,
+  "maxUses": 1,
+  "externalTransfer": false,
+  "tests": [
+    {
+      "id": "R32",
+      "result": "NOT_RUN",
+      "evidenceRef": null
+    }
+  ]
+}

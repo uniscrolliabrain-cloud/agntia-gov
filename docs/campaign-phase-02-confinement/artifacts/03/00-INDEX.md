@@ -1,0 +1,3 @@
+# F2 MT03 — Institutional Release Gate
+Baseline 91ce7da9a965b11395eda0f86a5fea0b7d6092ad. [Evidencia](01-evidence.md) · [Custodia](02-custody.md) · [Contrato](03-release-contract.md) · [Estados](04-state-machine.md) · [Canales](05-channels.md) · [Autoridad y derechos](06-authority.md) · [Pruebas](07-tests.md) · [Patchsets](08-patchsets.md) · [Fixture JSON](09-example.json).
+PROPOSAL, no ejecución. F2-G3 OPEN. Reconciliación documental de MT04, no autorización de telemetría.
