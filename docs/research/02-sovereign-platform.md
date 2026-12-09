@@ -1,0 +1,18 @@
+# Plataforma soberana y desconectada — ADR propuesto GOV-001
+Requisito de producto: ninguna dependencia obligatoria de Fly, Vercel, Neon, OpenRouter, GitHub público, CDN, DNS externo, SaaS de identidad o API LLM remota. Desarrollo con sintéticos separado de entorno real.
+## Evidencia
+Red Hat documenta el mirroring y conversión a entornos desconectados: https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/disconnected_environments/connected-to-disconnected
+Red Hat documenta inferencia local sin Internet: https://docs.redhat.com/en/documentation/red_hat_ai_inference/3.5/html/deploy_the_standalone_red_hat_ai_inference_container_in_a_disconnected_environment/inference-serving-the-model-disconnected-environment_disconnected-deploy
+Las versiones citadas prueban capacidad documentada, no fijan versión de producción. Seleccionar release soportada y cualificada, matriz de compatibilidad y ciclo de vida.
+## Perfiles
+LAB: sintéticos, cluster de ensayo, sin pretensión ENS. GOV-CONNECTED: OpenShift institucional, egress explícito autorizado y proxies. GOV-RESTRICTED: sin acceso externo rutinario, repositorios espejo internos. GOV-AIRGAP: importaciones controladas mediante transferencia aprobada; sin conexión de runtime a Internet. Cada perfil requiere evidencia y evaluación propias.
+## Stack candidato
+RHEL/RHCOS, OpenShift Container Platform, OCI/CRI-O/Podman/Buildah, Quay, OpenShift GitOps/Argo CD, Pipelines/Tekton, OpenShift AI, Red Hat AI Inference/vLLM, Red Hat Build of Keycloak, PostgreSQL, pgvector, KMS/HSM institucional, OpenTelemetry/Prometheus, Compliance Operator y controles de admisión. Todos pendientes de verificar soporte exacto, licencias, CPSTIC donde aplique, seguridad, requisitos de red y certificación. No declarar OpenShift certificado ENS Alta por asociación con otro producto.
+## Topología
+Zona de importación → cuarentena → escaneo/licencias/firma → repositorios espejo internos → cluster build aislado → registro de promoción → cluster ejecución. Separar control de agentes, workloads de clientes, inferencia GPU y datos. Namespaces no bastan como única frontera entre tenants hostiles: evaluar clusters separados. Agente sin cluster-admin, sin Docker socket, sin secretos, sin acceso directo al control plane ni promoción productiva.
+## Paquete de instalación
+Manifiestos Helm/Kustomize versionados; imágenes por digest; catálogos de operadores, dependencias pnpm/Python, pesos/tokenizers, documentación, corpus normativo y trust bundles espejados; SBOM y firmas; BOM de compatibilidad; runbook instalación, actualización, recuperación, rotación y desinstalación. Registro privado de artefactos, Git institucional y CI interno. Revisar uso de certificados, fuentes, NTP, DNS, métricas y licencias offline. Importación de parches con aprobación y evidencia de integridad; no confiar sólo en aislamiento.
+## Pruebas de aceptación
+1 instalar desde paquete cerrado en cluster sin Internet; 2 generar tres apps y ejecutar compilación, E2E y RAG sin egress; 3 observar y bloquear intentos de salida; 4 rechazar imagen no firmada o digest desconocido; 5 restaurar datos y volver a release autorizada; 6 revocar identidad y comprobar aislamiento; 7 actualizar offline y comprobar migraciones. Registrar versiones, logs y fallos. Ninguna prueba ejecutada aún.
+## Portabilidad
+Kubernetes compatible como segundo perfil sólo tras pruebas equivalentes; no rebajar controles por portabilidad. Aplicaciones generadas entregan OCI, manifests, configuración y expediente. No generar acceso privilegiado, hostPath arbitrario ni operadores nuevos sin revisión.

@@ -1,0 +1,15 @@
+# Cadena de conformidad, adquisición y cualificación
+Fuentes primarias: https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191 (RD 311/2022, especialmente anexo II op.nub.1); https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13219-el-centro-criptologico-nacional-incorpora-18-productos-cualificados-70-aprobados-y-un-nuevo-servicio-al-catalogo-cpstic.html ; https://www.ccn-cert.cni.es/es/seguridad-al-dia/novedades-ccn-cert/13177-el-ccn-actualiza-45-de-las-73-familias-del-cpstic-para-simplificar-la-cualificacion-de-productos-de-seguridad-tic.html
+El ENS contempla controles específicos para servicios cloud de terceros; comprobar categoría, refuerzos, alcance y guías aplicables. CPSTIC recoge productos/servicios evaluados o cualificados con condiciones de empleo; no todo software tiene certificación individual obligatoria ni estar en catálogo basta para certificar el sistema.
+## Gate de componentes
+ComponentApproval: nombre, fabricante, versión exacta, digest, licencia, función, categoría y ámbito, referencia CPSTIC/certificado si aplicable, emisor, vigencia, PES/configuración, evidencias, soporte, vulnerabilidades, responsable y revisión. Estados CANDIDATE/VERIFIED/APPROVED/REJECTED/EXPIRED. Certificado no localizado significa UNKNOWN, no certificado. Prohibir promoción productiva mientras falten requisitos aplicables. Excepciones sólo según procedimiento legal y autoridad competente; nunca por decisión del agente.
+## Cinco ámbitos
+A producto y módulos criptográficos; B infraestructura/proveedor; C plataforma generadora Agntia GOV; D sistema municipal generado; E operación continua. Registrar fronteras, responsabilidades compartidas, subcontratistas, declaración de aplicabilidad, dependencias y evidencias heredables. No reutilizar certificación fuera de su alcance.
+## Proceso
+Clasificación y riesgos → requisitos → selección de componentes → configuración segura → verificación → revisión independiente → evaluación/certificación cuando proceda → operación y renovaciones. El PMV sólo prepara evidencia, no emite certificados. ENS Alta objetivo de diseño, sin promesa de logro. Información clasificada requiere régimen separado y queda fuera de alcance.
+## Crypto
+Mantener baseline autorizado y perfil híbrido experimental. Incorporar ML-KEM/ML-DSA según protocolos, biblioteca, autorización y empleo seguro verificados; no improvisar combinación ni afirmar conformidad PQ por uso de FIPS. Si autorización no existe, bloquear uso productivo del perfil experimental. Criptoagilidad y CBOM desde el primer release. Revisar CCN y NIST/IETF en macroturno específico.
+## Adquisición
+Antes de comprar o contratar, contrastar catálogo vigente y certificado original, versión, vigencia, configuración y servicios cubiertos; evaluar alternativas y licencias, mantenimiento y salida; obtener revisión de seguridad, jurídica y contratación. No prescribir fabricante exclusivo en pliegos sin justificación y consideración de equivalencias conforme a régimen aplicable.
+## Resultado actual
+No se han verificado certificados individuales del stack candidato ni ejecutado controles. No hay certificación de Agntia GOV.
