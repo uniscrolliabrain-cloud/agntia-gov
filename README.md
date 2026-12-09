@@ -26,3 +26,6 @@ Los documentos son requisitos propuestos, no afirmaciones de implementación. La
 
 ## Dirección de trabajo vigente
 [Campaña de consolidación profunda: 10 macroturnos](docs/campaign-gov-deep-10/00-INDEX.md). Sustituye la secuencia de investigación anterior, conserva su evidencia y establece decisiones canónicas, gates y auditoría. Sin estimaciones de tiempo. Multimodelo local y remoto institucional europeo autorizado; perfil airgap autónomo.
+
+## Secuencia estratégica de producto
+Fase 01: clon futuro de agente estabilizado y desarrollo funcional GOV completo. Fase 02: encapsulamiento institucional sin eliminar capacidades. Después GOV Pro Beta con organismos seleccionados, observación y evolución conjunta; licencias institucionales. [Campaña fase 02 — cinco macroturnos](docs/campaign-phase-02-confinement/00-INDEX.md). Esta secuencia prevalece sobre interpretaciones anteriores del orden de producto; los controles de seguridad básicos y gates técnicos siguen vigentes.

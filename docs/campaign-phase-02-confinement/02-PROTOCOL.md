@@ -1,0 +1,7 @@
+# Protocolo de ejecución
+1. Leer mandato, gates, prompt propio, informes anteriores, bitácora, blueprint MT10 y artefactos relevantes de campaña deep-10. Verificar HEAD y cambios concurrentes.
+2. Investigar fuentes oficiales y código upstream mediante SHA fijo cuando proceda; registrar URL/ruta, versión, fecha, sección y límite. Los contratos futuros del clon fase01 son UNKNOWN hasta baseline real. No inventar implementación, certificados ni resultados.
+3. Por cada macroturno entregar diseño, invariantes, decisiones, contratos ilustrativos, threat model/risks, matriz superficie→control→test→responsable y futuros patchsets con dependencias, rollback y cierre. Cada hallazgo tiene ID y evidencia. Cada test tiene fixture, precondición, esperado, observado/NOT_RUN.
+4. Reutilizar kernel, runtime, capabilities, approvals, observer, event bus y coder existentes; no motor paralelo. Deny-by-default, fail-closed, mínimo privilegio y separación de funciones. No generar primitivas propias. Separar plataforma, aplicaciones y operación.
+5. No tocar código agente ni crear clon; no datos reales, despliegues, compras, pentest externo o pruebas destructivas. Documentos en artifacts/NN, informe y bitácora en mismo commit. Revisar refs y dependencias.
+6. Estados OPEN/BLOCKED/READY_FOR_REVIEW/PASSED/REVOKED. Sólo revisor competente pasa gates con evidencia. No plazos estimados; avance por gates. Informe chat breve con enlaces y limitaciones.

@@ -1,0 +1,2 @@
+# Bitácora fase 02
+2026-12-09 — Inicialización en baseline c8eea620aff509124259c81fe41182a56b1dd776; cinco prompts y cinco informes pendientes. Mandato estratégico de usuario registrado; sin código, clon ni ejecución de pruebas. Próximo MT01.
