@@ -23,3 +23,6 @@ Fábrica soberana de software público asistida por IA, especializada en España
 Slow propone → Kernel valida → Runtime ejecuta → Fast comunica. Ningún agente puede autorizar su propia excepción, modificar políticas obligatorias ni declarar conformidad legal sin evidencias y revisión competente.
 
 Los documentos son requisitos propuestos, no afirmaciones de implementación. La autoridad pública conserva responsabilidad, titularidad y decisión de despliegue. No introducir datos reales durante el PMV.
+
+## Dirección de trabajo vigente
+[Campaña de consolidación profunda: 10 macroturnos](docs/campaign-gov-deep-10/00-INDEX.md). Sustituye la secuencia de investigación anterior, conserva su evidencia y establece decisiones canónicas, gates y auditoría. Sin estimaciones de tiempo. Multimodelo local y remoto institucional europeo autorizado; perfil airgap autónomo.
