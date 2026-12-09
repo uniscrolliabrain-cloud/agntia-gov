@@ -1,0 +1,8 @@
+# Gates MT04 y handoff
+G0-I1 investigación técnica y fuentes: READY_FOR_REVIEW documental. G1-I1 topología y threat model aprobados: OPEN. G1-I2 BOM exacto soportado y cualificación: OPEN. G2-I1 instalación desde cero offline: OPEN. G2-I2 build y tres apps sin egress: OPEN. G2-I3 identidad, DB y modelos internos: OPEN. G3-I1 aislamiento y permisos: OPEN. G5-I1 procedencia, revocación, restauración y revisión: OPEN.
+## Acceptance suite propuesta
+A01 instalar cluster/operadores desde bundle cerrado y comprobar inventario; A02 cortar salida externa y ejecutar build, RAG y preview con sintéticos; A03 verificar denegaciones red e identidad; A04 manipular artefacto de prueba y rechazar promoción; A05 revocar firma/approval y bloquear nueva promoción; A06 restaurar DB y registro con objetivos aprobados; A07 ensayar actualización soportada y recuperación; A08 probar separación de tenants y limpieza sandbox; A09 comprobar ausencia de telemetría externa; A10 reproducir expediente desde hashes. Registrar versión, configuración, resultado PASS/FAIL/NOT_RUN, logs, responsable y revisión. Todos NOT_RUN.
+## Bloqueos
+No cluster de laboratorio confirmado, no hardware GPU medido, no versiones/licencias/certificados individuales aprobados, no auditoría de upstream. No declarar G2 ni ENS superados. No ejecutar despliegues ni contratar infraestructura en este turno.
+## Handoff MT05
+Investigar modelos españoles/europeos y de coding, licencias por peso/versión, runtimes offline, cuantización, hardware y métricas de evaluación; comparar candidatos con tareas idénticas. No inventar benchmarks. Mantener perfil local sin fallback. Bitácora: MT01–03 publicados; MT04 agrega especificación infraestructura. Gates no calendario.

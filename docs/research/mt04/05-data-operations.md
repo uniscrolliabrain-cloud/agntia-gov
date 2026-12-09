@@ -1,0 +1,11 @@
+# Datos, operación y resiliencia
+## Persistencia
+PostgreSQL institucional candidato; pgvector evaluado, no servicio externo obligatorio. Seleccionar operador según soporte OCP, SCC, storage CSI, backup, failover, versión de PostgreSQL, extensión y licencias. No afirmar certificación por asociación. Separar control, auditoría, RAG y aplicaciones; roles sin bypass RLS; separación de instancias o clusters según clasificación. Backup cifrado con claves institucionales, WAL/PITR si soportado, retención y restauración probada. Replicación no equivale a backup.
+## Identidad y secretos
+OIDC institucional, MFA, roles mapeados a autoridad, cuentas de servicio de alcance mínimo, rotación y revocación. KMS/HSM externo a workloads cuando corresponda; referencias no secretos en Git. No incluir claves en prompts, imágenes, logs, manifests o evidencias. Evaluar cifrado etcd y almacenamiento según política.
+## Disponibilidad
+Definir SLO/RTO/RPO por servicio y análisis de impacto, no cifras inventadas. Pruebas de pérdida nodo, DB, registro, inferencia y zona; colas durables y recuperación kernel; aislamiento de fallos de coder frente a aplicaciones reales. Capacidad y replicas por benchmark. PDB no garantiza disponibilidad; probar mantenimiento y fallos reales de laboratorio.
+## Observabilidad
+Métricas, logs y trazas locales; correlación intent→plan→job→artifact→release; minimización, control de acceso, integridad, retención y alertas. No exportar telemetría por defecto. Compliance Operator inspecciona aspectos técnicos; revisión humana y auditoría siguen necesarias: https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/observability/security_and_compliance/compliance-operator
+## Runbooks
+Instalación, actualización, rotación CA, revocación componente, pérdida registro, recuperación DB, compromiso credencial, aislamiento tenant, fallo GPU, incidente, retirada aplicación, exportación y restauración. Cada uno: autoridad, precondiciones, procedimiento, abort criteria, evidencia y escalado. No autorizar acciones irreversibles desde LLM.

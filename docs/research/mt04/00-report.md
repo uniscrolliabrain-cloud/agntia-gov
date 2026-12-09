@@ -1,0 +1,4 @@
+# MT04 — Infraestructura soberana
+2026-12-09. Fuentes técnicas primarias Red Hat consultadas; no instalación, benchmark ni certificación ejecutada. Continuación MT03 81205d7. G0 permanece abierto. No modificar upstream.
+Decisiones propuestas: OpenShift como perfil de referencia, Kubernetes alternativo sujeto a equivalencia; separar build no confiable y producción; operación desconectada reproducible; catálogo de componentes fijados y aprobados; agentes sin acceso privilegiado. Referencias 4.20 ilustran capacidades documentadas, no selección definitiva de release.
+Entregables: topología, compatibilidad, supply chain, aislamiento, persistencia, runbooks y gates. Handoff MT05: modelos locales, licencias y hardware. Criterio de avance exclusivamente evidencia y gates.
