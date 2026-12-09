@@ -1,0 +1,3 @@
+# MT05 Infraestructura soberana
+[Fuentes y BOM](01-bom.md) · [Topología y perfiles](02-topology.md) · [Red e identidades](03-network-identity.md) · [Instalación offline](04-install.md) · [Manifiestos ilustrativos](05-manifests.md) · [Operación y recuperación](06-operations.md) · [Equivalencia Kubernetes](07-portability.md) · [Capacidad y migración](08-capacity.md) · [Gates](09-gates.md).
+Baseline 846554c915a5f0f6891c93bba9759aad22adb680. Consulta 2026-12-09. Todo PROPOSAL/CANDIDATE; no infraestructura adquirida o desplegada.

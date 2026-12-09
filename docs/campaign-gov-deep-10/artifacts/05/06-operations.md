@@ -1,0 +1,12 @@
+# Runbooks de operación y recuperación
+|Evento|Autoridad y precondición|Secuencia propuesta|Abort/evidencia|
+|---|---|---|---|
+|Upgrade offline|operador+seguridad, grafo soportado|mirror ruta completa, backup, ensayo staging, aprobar ventana, actualizar y comprobar operadores/apps|degradación no prevista: parar y escalar; no downgrade improvisado; logs y BOM|
+|Pérdida control plane|administrador, diagnóstico quorum|seguir procedimiento fabricante; etcd restore sólo si indicado, backup de misma versión z|si API/etcd disponible no restaurar por rutina; S14; evidencia quorum/version|
+|Pérdida DB|DBA, backup y WAL verificados|aislar escrituras, restaurar a instancia separada, PITR, validar integridad/tenant, reconciliar jobs y efectos antes de reabrir|RPO/RTO incumplido o doble efecto: bloquear; recibos y medición|
+|Pérdida registro/Git|custodio|restaurar metadata y objetos coherentes, comprobar digests y firmas, reconstruir índice|artefacto desconocido no promover|
+|Revocación clave/modelo/imagen|seguridad|revocar trust/allowlist, bloquear nuevos jobs/promociones, identificar releases afectados, plan de continuidad y reemplazo|no borrar evidencia ni desactivar servicio esencial indiscriminadamente|
+|Fallo GPU|operador inferencia|cola/abstención, fallback local aprobado o remoto sólo CONNECTED y autorizado|no bajar clasificación ni salida global|
+|Compromiso tenant|equipo incidente|aislar ámbito, preservar evidencia, rotar identidades, revisar causalidad y notificación aplicable|no acceso masivo a otros tenants|
+|Salida proveedor|autoridad institucional|export OCI, código, manifests, datos, migraciones, corpus/licencias, expediente y restore en destino|validar derechos y legibilidad; no export secretos|
+etcd backup no cubre datos PV ni PostgreSQL; copias específicas y recuperación consistente, claves y CA custodiadas fuera del mismo fallo. S12/S14: control plane y OADP. Diseñar backup de DB con WAL y restore separado; backups cifrados e inmutabilidad según política, no equiparar réplica a copia. Definir SLO, RTO/RPO por análisis de impacto del servicio, no cifras prefijadas. Ensayar pérdida de zona, nodo, registro, IdP, DB, GPU y coder; aplicaciones operativas independientes. Medir tiempos de recuperación reales en laboratorio, no estimar calendario. Observer correlaciona intent/plan/job/image/release; logs minimizados, acceso segregado, integridad y retención jurídica. Cumplimiento y certificación no se deducen de Compliance Operator.

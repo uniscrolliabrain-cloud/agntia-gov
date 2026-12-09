@@ -11,3 +11,6 @@ Entrada 2b20977a081276bf40c90a03e2a87fb6054f4eff. 8 artefactos, informe 03. 46 r
 
 ## MT04 — 2026-12-09
 Entrada 7ea07fe7ef924f10bb5a5b1ff02e59c7824805cf. 8 artefactos, informe 04. 10 referentes, 20 patrones, 8 alternativas, 13 hallazgos, 12 fixtures NOT_RUN. Búsqueda CTT/EU indexada parcial; releases/licencias no aprobados, DEFER para los tres casos. G0/G1 OPEN. Próximo MT05 infraestructura soberana. Sin código ni cambios upstream.
+
+## MT05 — 2026-12-09
+Entrada 846554c915a5f0f6891c93bba9759aad22adb680. 10 artefactos, informe 05; BOM 18 candidatos, cuatro perfiles, 22 pruebas NOT_RUN, 12 hallazgos. OCP4.20 referencia candidata; soporte exacto, GPU, DB y cualificación pendientes. G0/G1/G2 OPEN. Próximo MT06 cognición multimodelo. Sin infraestructura adquirida ni cambios upstream.
