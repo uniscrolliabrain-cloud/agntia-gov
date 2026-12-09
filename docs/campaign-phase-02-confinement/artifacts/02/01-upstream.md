@@ -1,0 +1,11 @@
+# Evidencia de código
+Lectura directa selectiva 2026-12-09 sobre SHA 0643edc9e33653ae78be727fde6eafa4c5b5e4e6 de agente, NO HEAD actual ni clon futuro. Base URL https://github.com/uniscrolliabrain-cloud/agente/blob/0643edc9e33653ae78be727fde6eafa4c5b5e4e6/
+| ID | Ruta y líneas leídas | Observación y adaptación |
+|---|---|---|
+| U01 | apps/server/src/engine/authz/pdp.ts L9–22,51–107,110–121 | contexto y target tipados, deny-overrides, permiso explícito de agente opcional, rol fresco; añadir restricciones institucionales al PDP único, exigir composición gobernada |
+| U02 | apps/server/src/engine/capabilities/registry.ts L5–28,70–116 | published/tenant/legacy, perfil gobernado y caché con getFresh; prohibir legacy y usar estado fresco para efectos |
+| U03 | apps/server/src/kernel/context/kernel-context.ts L11–40 | tenant y actor obligatorios; roles genéricos, persona opcional, helper systemContext; identidad institucional adicional resuelta en servidor, no autoridad por persona ni system |
+| U04 | apps/server/src/kernel/kernel.ts L25–40,71–93,111–125 | transaction/lock opcionales, tenant scope sólo comparado si existe, hooks no fatales; exigir wiring y evidencia crítica durable, no convertir hook en garantía |
+| U05 | packages/domain/src/capability.ts L9–47,54–74 | efectos read/write/external_write/notification, defaults y bundle selección sin autoridad; clasificar destino real incluso en read, verificar efectos declarados vs observados |
+| U06 | apps/server/src/engine/execution/code-run.ts L18–43,45–62,69–95,98–125 | bridge start/status/cancel/decide, parseo de aprobación textual, progreso limitado, requestId estable, transporte HTTP; aprobación textual no válida para liberación, estado y ámbito autenticados, proyección de mensajes |
+Evidencia heredada (no relectura directa de código en este turno): deep-10 MT01 baselines/F01–15, MT06 U01–07, MT07 crosswalk. Runner claim/fence/digest, SOP reanudación, EventBus, publication y Observer son candidatos de integración, no wiring certificado. No ejecutar pruebas ni afirmar explotación. Futura fase01 puede cambiar rutas y contratos; auditar de nuevo.

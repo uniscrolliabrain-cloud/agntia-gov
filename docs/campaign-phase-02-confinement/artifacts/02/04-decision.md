@@ -1,0 +1,10 @@
+# Contrato de decisión institucional
+Propuesta de metadata y predicados dentro del PDP existente; no servicio autónomo que emita permisos.
+```ts
+type CapabilityState = 'BLOCKED'|'INTERNAL_ONLY'|'REVIEW_REQUIRED'|'SUSPENDED'|'REVOKED';
+type ActionClass = 'READ_VIEW'|'INTERNAL_EFFECT'|'ADMIN_CHANGE'|'IMPORT'|'RELEASE_REQUEST'|'EXTERNAL_EFFECT';
+type Restriction = {tenantRef:string; capabilityRef:string; contractDigest:string; state:CapabilityState; allowedPurposes:string[]; allowedProfiles:string[]; resourceScopeRef:string; classificationRef:string; policyDigest:string; authorityRef:string; validFrom:string; expiresAt?:string; revision:number};
+type DecisionBinding = {actorRef:string; tenantRef:string; sessionRef:string; authorityRef:string; capabilityRef:string; contractDigest:string; actionClass:ActionClass; resourceRef:string; inputDigest:string; destinationRef?:string; purposeRef:string; classificationRef:string; profileRef:string; policyDigest:string; publicationDigest:string; revocationEpoch:number; approvalRef?:string; correlationRef:string};
+type DecisionReceipt = {bindingDigest:string; result:'ALLOW_INTERNAL'|'DENY'|'REVIEW_REQUIRED'|'ALLOW_BROKER_ONLY'; reasonCode:string; evidenceRef:string};
+```
+Tipos ilustrativos; mapear a PolicyContext/Target, CapabilityContract, approval binding y CapabilityStepReceipt reales. No aceptar binding del usuario; resolver en servidor y canonicalizar con algoritmo/version aprobado. Validar contrato publicado y efecto real, identidad/rol vigente, autoridad, licencia cuando proceda, ámbito, propósito, clasificación y política. DENY prevalece; REVIEW_REQUIRED no ejecuta. ALLOW_BROKER_ONLY no ejecuta hasta consumo de grant específico MT03. No credenciales en recibos ni prompts. Read/view requiere proyección de campos; lectura interna no autoriza exportación. Cambios de política son capabilities administrativas gobernadas, con revisión independiente y versión monotónica. Rechazar rollback a políticas más permisivas no aprobadas.

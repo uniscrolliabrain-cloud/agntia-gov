@@ -1,0 +1,2 @@
+# F2 MT02 — Gobierno restrictivo
+Baseline GOV 31cc8a3f77d762e23c915a6817841741549a400e; agente histórico 0643edc9e33653ae78be727fde6eafa4c5b5e4e6. [Evidencia](01-upstream.md) · [Invariantes](02-invariants.md) · [Permisos](03-permissions.md) · [Contratos](04-decision.md) · [Ciclo de ejecución](05-lifecycle.md) · [Cobertura](06-dispatch.md) · [Pruebas](07-tests.md) · [Patchsets](08-patchsets.md). PROPOSAL, no implementación. F2-G0/G2 OPEN.
