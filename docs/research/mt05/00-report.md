@@ -1,0 +1,4 @@
+# MT05 — Inteligencia artificial multimodelo soberana
+Decisión explícita del usuario: «No hay ningún problema para tener opciones de usar Anthropic, Claude o OpenAI mientras que estén en Europa y sean la versión privada de gobiernos. Es completamente legal usarlo. Lo que hacemos es que somos multimodelo».
+Interpretación de arquitectura: admitir modelos locales, europeos y proveedores globales con ofertas institucionales europeas autorizadas; no restringir por nacionalidad del fabricante. La legalidad se evalúa para cada servicio, configuración, finalidad y contrato; residencia europea no basta por sí sola. Mantener perfil airgap autónomo sin llamadas remotas. Esta decisión refina MT01 y MT04 y prevalece sobre cualquier exclusión general de proveedores remotos.
+G0 abierto. No benchmarks, certificados ni despliegues ejecutados. Avance por gates, no plazos. MT05 reconstruido desde MT04; no afirmar recuperación del trabajo perdido.
