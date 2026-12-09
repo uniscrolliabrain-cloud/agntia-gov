@@ -1,0 +1,3 @@
+# MT04 — Reutilización y benchmark
+[Referentes](01-benchmark.md) · [Transferencia](02-patterns.md) · [Búsquedas por caso](03-discovery.md) · [Evaluación](04-assessment.md) · [Publicación](05-publiccode.md) · [Gobernanza](06-governance.md) · [Gates](07-gates.md).
+Baseline 7ea07fe7ef924f10bb5a5b1ff02e59c7824805cf. Consulta 2026-12-09. Fuentes HTML/indexadas; no se ha clonado ni ejecutado software ajeno. Licencias de rama/documentación no equivalen a revisión por release. Todos los candidatos sin aprobación.

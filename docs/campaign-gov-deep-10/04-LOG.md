@@ -8,3 +8,6 @@ Entrada 8106bb70f12956a23e7f007c9a01069201c12688. 9 artefactos, informe 02 y bit
 
 ## MT03 — 2026-12-09
 Entrada 2b20977a081276bf40c90a03e2a87fb6054f4eff. 8 artefactos, informe 03. 46 requisitos candidatos, 26 referencias, 12 hallazgos. AI Act modificación 2026/1744 y CRA fechas identificadas. Fuentes parcialmente contrastadas y UNKNOWN explícitos; no dictamen ni tests. G0/G1 OPEN. Próximo MT04 reutilización y benchmark.
+
+## MT04 — 2026-12-09
+Entrada 7ea07fe7ef924f10bb5a5b1ff02e59c7824805cf. 8 artefactos, informe 04. 10 referentes, 20 patrones, 8 alternativas, 13 hallazgos, 12 fixtures NOT_RUN. Búsqueda CTT/EU indexada parcial; releases/licencias no aprobados, DEFER para los tres casos. G0/G1 OPEN. Próximo MT05 infraestructura soberana. Sin código ni cambios upstream.

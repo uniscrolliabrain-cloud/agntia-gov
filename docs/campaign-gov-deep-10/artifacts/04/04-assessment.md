@@ -1,0 +1,17 @@
+# Evaluación de alternativas y decisiones
+No media ponderada para requisitos obligatorios. Fit por requisito; seguridad, licencia, autoridad, accesibilidad, portabilidad, soporte y conectividad UNKNOWN bloquean promoción. Modo de exploración distinto de decisión aprobada.
+| ID | Fit preliminar (documentación) | Licencia declarada / gap | Operación/portabilidad | Modo candidato / decisión actual |
+|---|---|---|---|---|
+| A1 | agenda, recursos; reglas municipales/capacidad/DST a verificar | GPL-3.0 repositorio; tag/dependencias UNKNOWN | docker documentado; OCP SCC, DB export y offline UNKNOWN | CONFIGURE / DEFER |
+| A2 | servicio municipal real | derechos UNKNOWN | API/instancia UNKNOWN | INTEGRATE si autorizado / DEFER |
+| B1 | avisos geográficos y enrutamiento | AGPL antecedente; tag UNKNOWN | Open311 antecedente; red/mapas/offline UNKNOWN | REUSE o EXTEND / DEFER |
+| B2 | quejas y formularios declarativos | MIT en DIGIT-OSS master; otros componentes UNKNOWN | microservicios; coste y BOM UNKNOWN | INTEGRATE o patrón / DEFER |
+| B3 | avisos reales | derechos UNKNOWN | API UNKNOWN | INTEGRATE / DEFER |
+| C1 | edición geoespacial; no gestión completa de órdenes | GPL-2.0 mostrado; tag UNKNOWN | exportación y plugins a evaluar | INTEGRATE herramienta / DEFER |
+| C2 | inventario árboles | licencia y mantenimiento UNKNOWN | despliegue y export UNKNOWN | REUSE si verificable / DEFER |
+| C3 | datos útiles para esquema | licencia por dataset UNKNOWN | no software | referencia semántica / DEFER |
+Prioridad de evaluación: A1, B1, C1+C2; no aprobación de BUILD ni compras. A1: validar flujos, accesibilidad y seguridad, comparar configuración con plantilla nueva. B1: comprobar mantenimiento, Open311, autoridad, moderación, datos y mapas; si inadecuado motivar BUILD. C1 puede servir edición GIS y C2 inventario; comparar composición con app local de órdenes; no adoptar SIG pesado por defecto. Los tres demostradores continúan fixtures sintéticos.
+## Contrato de assessment (extiende research/mt03/03, no nuevo PDP)
+CandidateVersion: candidateId, upstreamUrl, releaseTag, commitSha, artifactDigest, licenseExpression, licenseEvidenceRefs, componentSBOMRef, maintenancePolicyRef, supportedProfiles, dataExportRefs. SearchReceipt: tenant/project/intentDigest, catalog, query, filters, timestamp, snapshotRef, resultRefs, coverageLimits. FitEvidence: requirementId, PASS/FAIL/UNKNOWN, versionRef, testRef, observedResult, reviewer. ReuseDecision existente incorpora referencias a versiones, búsqueda y evaluación; policyDigest, authorityRef y aprobación ligados al hash de intención y alcance. No confundir approval de plan con promoción. Desconocido no se puntúa como cero.
+## Coste total sin calendario de trabajo
+TCO por horizonte institucional elegido = licencia/soporte + integración + infraestructura + migración + pruebas/revisión + formación + operación + actualizaciones + salida. Variables por instalación, tenant, volumen y criticidad; medir con fixtures y cotizaciones autorizadas. Sin euros ni ahorro inventados. Comparar alternativas sólo con misma finalidad, alcance y requisitos mínimos. Reusar puede ser más caro si mantenimiento, integración o accesibilidad insuficientes. Eliminar dependencia si no supera revisión, no adaptar licencia mediante cambio de nombre.
