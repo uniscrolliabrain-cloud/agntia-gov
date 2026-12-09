@@ -1,0 +1,3 @@
+# MT07 — Seguridad y cualificación
+Baseline 276c6a0715bae4b3172ebb61c2948fb1c68d948d. [Fuentes](01-sources.md) · [Alcance](02-scope.md) · [Matriz](03-controls.md) · [Cualificación](04-qualification.md) · [Amenazas](05-threats.md) · [Upstream](06-upstream.md) · [Pruebas](07-tests.md) · [Operación](08-operations.md) · [Auditoría y gates](09-gates.md).
+Diseños PROPOSAL, pruebas NOT_RUN. No certificación ni autorización de producción.

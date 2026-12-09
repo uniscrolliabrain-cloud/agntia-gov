@@ -17,3 +17,6 @@ Entrada 846554c915a5f0f6891c93bba9759aad22adb680. 10 artefactos, informe 05; BOM
 
 ## MT06 — 2026-12-09
 Entrada f898df4973e1fe5fd95eaf4cfca3d76f7b832fc7. 9 artefactos, informe 06; 9 modelos locales, 7 canales remotos, 7 hallazgos upstream, 12 riesgos, 24 fixtures NOT_RUN. Benchmark propuesto, ningún proveedor aprobado. G0–G5 OPEN. Próximo MT07. Sin cambios upstream ni inferencia real.
+
+## MT07 — 2026-12-09
+Entrada 276c6a0715bae4b3172ebb61c2948fb1c68d948d. 10 artefactos e informe 07; 48 medidas candidatas, 12 registros cualificación, 20 amenazas, 22 fixtures NOT_RUN, 8 playbooks. 2 fichas CCN verificadas, certificados/PES originales no revisados. G0–G5/G7 OPEN; sin cambios upstream. Próximo MT08.
